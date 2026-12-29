@@ -1,0 +1,155 @@
+{
+  "source": "krea2",
+  "size_px": [
+    1024,
+    1024
+  ],
+  "crop_xy": [
+    299,
+    225
+  ],
+  "crop_side_px": 500,
+  "versions": {
+    "python": "3.12.11",
+    "Pillow": "13.0.0",
+    "jpeg": "6.2"
+  },
+  "legend": {
+    "E": "exact full claim",
+    "M": "missing",
+    "W": "wrong",
+    "N": "negative remained null",
+    "F": "non-null negative"
+  },
+  "method": "Four held-out angles on the same full RGB images and 500 px off-grid crops as the orientation test. Apply one bicubic rotation to the source or crop with fixed canvas and black fill. Save full inputs as PNG, cropped inputs as Q90 4:2:0 JPEG. Compare full claims with original controls in both modes. Positive angles rotate counterclockwise.",
+  "tests": {
+    "full_png": {
+      "rows": [
+        {
+          "angle_degrees_ccw": -1.4,
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "M",
+            "off": "N"
+          }
+        },
+        {
+          "angle_degrees_ccw": -0.8,
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "angle_degrees_ccw": 0.37,
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "angle_degrees_ccw": 2.35,
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "M",
+            "off": "N"
+          }
+        }
+      ],
+      "counts": {
+        "default": {
+          "E": 0,
+          "M": 4,
+          "W": 0,
+          "N": 4,
+          "F": 0
+        },
+        "recover": {
+          "E": 2,
+          "M": 2,
+          "W": 0,
+          "N": 4,
+          "F": 0
+        }
+      }
+    },
+    "crop_jpeg": {
+      "rows": [
+        {
+          "angle_degrees_ccw": -1.4,
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "M",
+            "off": "N"
+          }
+        },
+        {
+          "angle_degrees_ccw": -0.8,
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "angle_degrees_ccw": 0.37,
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "angle_degrees_ccw": 2.35,
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "M",
+            "off": "N"
+          }
+        }
+      ],
+      "counts": {
+        "default": {
+          "E": 0,
+          "M": 4,
+          "W": 0,
+          "N": 4,
+          "F": 0
+        },
+        "recover": {
+          "E": 2,
+          "M": 2,
+          "W": 0,
+          "N": 4,
+          "F": 0
+        }
+      }
+    }
+  }
+}

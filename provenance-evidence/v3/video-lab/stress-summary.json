@@ -1,0 +1,618 @@
+{
+  "inputs": {
+    "stress": "aef0227bd71983dbbfccedfb10ad4291e78a9fdc4edf949c94503236a98de980",
+    "replay-stress": "a60ce4be02fba2c53854a1f5ceb8d8a34020f8ee9f565cc3ed9d2cbfb15e51a1",
+    "stress-new": "1e310992951f26402b1326d88f64d6a5e09814f253e4ac16ac4dea5a4d6b5fa6"
+  },
+  "method": "Growth compares summed first-pass MP4 bytes over six records against six copies of the control for that source and CRF. Each match compares an entire first-pass MP4 SHA-256 with its paired original-run value.",
+  "same_control_hashes": 6,
+  "same_replay_hashes_out_of_14_per_source": {
+    "wan": 14,
+    "pan": 14,
+    "weave": 2
+  },
+  "results": {
+    "stress": [
+      {
+        "source": "wan",
+        "source_crf": 23,
+        "off_bytes": 47861,
+        "marked_total_bytes": 320474,
+        "marked_count": 6,
+        "growth_pct": 11.599,
+        "peak_growth_pct": 11.832,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "wan",
+        "source_crf": 28,
+        "off_bytes": 23831,
+        "marked_total_bytes": 167870,
+        "marked_count": 6,
+        "growth_pct": 17.403,
+        "peak_growth_pct": 17.847,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 5,
+            "M": 1
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "pan",
+        "source_crf": 23,
+        "off_bytes": 254601,
+        "marked_total_bytes": 1567212,
+        "marked_count": 6,
+        "growth_pct": 2.593,
+        "peak_growth_pct": 2.667,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "pan",
+        "source_crf": 28,
+        "off_bytes": 123964,
+        "marked_total_bytes": 768262,
+        "marked_count": 6,
+        "growth_pct": 3.291,
+        "peak_growth_pct": 3.562,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "weave",
+        "source_crf": 23,
+        "off_bytes": 91286,
+        "marked_total_bytes": 588221,
+        "marked_count": 6,
+        "growth_pct": 7.395,
+        "peak_growth_pct": 8.081,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "M": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "M": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "weave",
+        "source_crf": 28,
+        "off_bytes": 36898,
+        "marked_total_bytes": 250989,
+        "marked_count": 6,
+        "growth_pct": 13.371,
+        "peak_growth_pct": 15.391,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "M": 6
+          },
+          "odd_direct": {
+            "M": 4,
+            "E": 2
+          },
+          "odd_crf28": {
+            "M": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      }
+    ],
+    "replay-stress": [
+      {
+        "source": "wan",
+        "source_crf": 23,
+        "off_bytes": 47861,
+        "marked_total_bytes": 320474,
+        "marked_count": 6,
+        "growth_pct": 11.599,
+        "peak_growth_pct": 11.832,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "wan",
+        "source_crf": 28,
+        "off_bytes": 23831,
+        "marked_total_bytes": 167870,
+        "marked_count": 6,
+        "growth_pct": 17.403,
+        "peak_growth_pct": 17.847,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "pan",
+        "source_crf": 23,
+        "off_bytes": 254601,
+        "marked_total_bytes": 1567212,
+        "marked_count": 6,
+        "growth_pct": 2.593,
+        "peak_growth_pct": 2.667,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "pan",
+        "source_crf": 28,
+        "off_bytes": 123964,
+        "marked_total_bytes": 768262,
+        "marked_count": 6,
+        "growth_pct": 3.291,
+        "peak_growth_pct": 3.562,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "weave",
+        "source_crf": 23,
+        "off_bytes": 91286,
+        "marked_total_bytes": 632470,
+        "marked_count": 6,
+        "growth_pct": 15.474,
+        "peak_growth_pct": 16.091,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "weave",
+        "source_crf": 28,
+        "off_bytes": 36898,
+        "marked_total_bytes": 283800,
+        "marked_count": 6,
+        "growth_pct": 28.191,
+        "peak_growth_pct": 30.503,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      }
+    ],
+    "stress-new": [
+      {
+        "source": "wan",
+        "source_crf": 23,
+        "off_bytes": 47861,
+        "marked_total_bytes": 320223,
+        "marked_count": 6,
+        "growth_pct": 11.511,
+        "peak_growth_pct": 11.864,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "wan",
+        "source_crf": 28,
+        "off_bytes": 23831,
+        "marked_total_bytes": 167196,
+        "marked_count": 6,
+        "growth_pct": 16.932,
+        "peak_growth_pct": 18.027,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "pan",
+        "source_crf": 23,
+        "off_bytes": 254601,
+        "marked_total_bytes": 1565619,
+        "marked_count": 6,
+        "growth_pct": 2.488,
+        "peak_growth_pct": 2.665,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "pan",
+        "source_crf": 28,
+        "off_bytes": 123964,
+        "marked_total_bytes": 767927,
+        "marked_count": 6,
+        "growth_pct": 3.246,
+        "peak_growth_pct": 3.572,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "weave",
+        "source_crf": 23,
+        "off_bytes": 91286,
+        "marked_total_bytes": 631262,
+        "marked_count": 6,
+        "growth_pct": 15.254,
+        "peak_growth_pct": 15.727,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      },
+      {
+        "source": "weave",
+        "source_crf": 28,
+        "off_bytes": 36898,
+        "marked_total_bytes": 283352,
+        "marked_count": 6,
+        "growth_pct": 27.989,
+        "peak_growth_pct": 28.98,
+        "reads": {
+          "full": {
+            "E": 6
+          },
+          "even_direct": {
+            "E": 6
+          },
+          "even_crf28": {
+            "E": 6
+          },
+          "odd_direct": {
+            "E": 6
+          },
+          "odd_crf28": {
+            "E": 6
+          }
+        },
+        "control_reads": {
+          "full": "N",
+          "even_direct": "N",
+          "even_crf28": "N",
+          "odd_direct": "N",
+          "odd_crf28": "N"
+        }
+      }
+    ]
+  }
+}

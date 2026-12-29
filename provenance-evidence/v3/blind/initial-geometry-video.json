@@ -1,0 +1,404 @@
+{
+  "versions": {
+    "python": "3.12.11",
+    "numpy": "2.6.0",
+    "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "method": "Read all originals with default and recovery. For pan and Wan on1 and off at source CRF 23 and 28, decode once as RGB24 and apply one exact spatial permutation per case. No resizing or time edits. Swap width and height when required. Encode FFV1 bgr0 with original frame rate and verify all decoded RGB bytes before both reads. Check complete reference claims after all reads.",
+  "legend": {
+    "E": "exact full claim",
+    "M": "missing",
+    "W": "wrong",
+    "N": "negative remained null",
+    "F": "non-null negative"
+  },
+  "original_controls": {
+    "default": {
+      "E": 16,
+      "M": 0,
+      "W": 0,
+      "N": 6,
+      "F": 0
+    },
+    "recover": {
+      "E": 16,
+      "M": 0,
+      "W": 0,
+      "N": 6,
+      "F": 0
+    }
+  },
+  "verified_lossless_clips": 56,
+  "counts_excluding_originals": {
+    "default": {
+      "E": 0,
+      "M": 28,
+      "W": 0,
+      "N": 28,
+      "F": 0
+    },
+    "recover": {
+      "E": 28,
+      "M": 0,
+      "W": 0,
+      "N": 28,
+      "F": 0
+    }
+  },
+  "counts_by_edit": {
+    "mirror_left_right": {
+      "default": {
+        "E": 0,
+        "M": 4,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      },
+      "recover": {
+        "E": 4,
+        "M": 0,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      }
+    },
+    "mirror_top_bottom": {
+      "default": {
+        "E": 0,
+        "M": 4,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      },
+      "recover": {
+        "E": 4,
+        "M": 0,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      }
+    },
+    "rotate_90_ccw": {
+      "default": {
+        "E": 0,
+        "M": 4,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      },
+      "recover": {
+        "E": 4,
+        "M": 0,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      }
+    },
+    "rotate_180": {
+      "default": {
+        "E": 0,
+        "M": 4,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      },
+      "recover": {
+        "E": 4,
+        "M": 0,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      }
+    },
+    "rotate_270_ccw": {
+      "default": {
+        "E": 0,
+        "M": 4,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      },
+      "recover": {
+        "E": 4,
+        "M": 0,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      }
+    },
+    "reflect_main_diagonal": {
+      "default": {
+        "E": 0,
+        "M": 4,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      },
+      "recover": {
+        "E": 4,
+        "M": 0,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      }
+    },
+    "reflect_anti_diagonal": {
+      "default": {
+        "E": 0,
+        "M": 4,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      },
+      "recover": {
+        "E": 4,
+        "M": 0,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      }
+    }
+  },
+  "rows": {
+    "pan-off-23.mp4": {
+      "mirror_left_right": {
+        "default": "N",
+        "recover": "N"
+      },
+      "mirror_top_bottom": {
+        "default": "N",
+        "recover": "N"
+      },
+      "rotate_90_ccw": {
+        "default": "N",
+        "recover": "N"
+      },
+      "rotate_180": {
+        "default": "N",
+        "recover": "N"
+      },
+      "rotate_270_ccw": {
+        "default": "N",
+        "recover": "N"
+      },
+      "reflect_main_diagonal": {
+        "default": "N",
+        "recover": "N"
+      },
+      "reflect_anti_diagonal": {
+        "default": "N",
+        "recover": "N"
+      }
+    },
+    "pan-off-28.mp4": {
+      "mirror_left_right": {
+        "default": "N",
+        "recover": "N"
+      },
+      "mirror_top_bottom": {
+        "default": "N",
+        "recover": "N"
+      },
+      "rotate_90_ccw": {
+        "default": "N",
+        "recover": "N"
+      },
+      "rotate_180": {
+        "default": "N",
+        "recover": "N"
+      },
+      "rotate_270_ccw": {
+        "default": "N",
+        "recover": "N"
+      },
+      "reflect_main_diagonal": {
+        "default": "N",
+        "recover": "N"
+      },
+      "reflect_anti_diagonal": {
+        "default": "N",
+        "recover": "N"
+      }
+    },
+    "pan-on1-23.mp4": {
+      "mirror_left_right": {
+        "default": "M",
+        "recover": "E"
+      },
+      "mirror_top_bottom": {
+        "default": "M",
+        "recover": "E"
+      },
+      "rotate_90_ccw": {
+        "default": "M",
+        "recover": "E"
+      },
+      "rotate_180": {
+        "default": "M",
+        "recover": "E"
+      },
+      "rotate_270_ccw": {
+        "default": "M",
+        "recover": "E"
+      },
+      "reflect_main_diagonal": {
+        "default": "M",
+        "recover": "E"
+      },
+      "reflect_anti_diagonal": {
+        "default": "M",
+        "recover": "E"
+      }
+    },
+    "pan-on1-28.mp4": {
+      "mirror_left_right": {
+        "default": "M",
+        "recover": "E"
+      },
+      "mirror_top_bottom": {
+        "default": "M",
+        "recover": "E"
+      },
+      "rotate_90_ccw": {
+        "default": "M",
+        "recover": "E"
+      },
+      "rotate_180": {
+        "default": "M",
+        "recover": "E"
+      },
+      "rotate_270_ccw": {
+        "default": "M",
+        "recover": "E"
+      },
+      "reflect_main_diagonal": {
+        "default": "M",
+        "recover": "E"
+      },
+      "reflect_anti_diagonal": {
+        "default": "M",
+        "recover": "E"
+      }
+    },
+    "wan-off-23.mp4": {
+      "mirror_left_right": {
+        "default": "N",
+        "recover": "N"
+      },
+      "mirror_top_bottom": {
+        "default": "N",
+        "recover": "N"
+      },
+      "rotate_90_ccw": {
+        "default": "N",
+        "recover": "N"
+      },
+      "rotate_180": {
+        "default": "N",
+        "recover": "N"
+      },
+      "rotate_270_ccw": {
+        "default": "N",
+        "recover": "N"
+      },
+      "reflect_main_diagonal": {
+        "default": "N",
+        "recover": "N"
+      },
+      "reflect_anti_diagonal": {
+        "default": "N",
+        "recover": "N"
+      }
+    },
+    "wan-off-28.mp4": {
+      "mirror_left_right": {
+        "default": "N",
+        "recover": "N"
+      },
+      "mirror_top_bottom": {
+        "default": "N",
+        "recover": "N"
+      },
+      "rotate_90_ccw": {
+        "default": "N",
+        "recover": "N"
+      },
+      "rotate_180": {
+        "default": "N",
+        "recover": "N"
+      },
+      "rotate_270_ccw": {
+        "default": "N",
+        "recover": "N"
+      },
+      "reflect_main_diagonal": {
+        "default": "N",
+        "recover": "N"
+      },
+      "reflect_anti_diagonal": {
+        "default": "N",
+        "recover": "N"
+      }
+    },
+    "wan-on1-23.mp4": {
+      "mirror_left_right": {
+        "default": "M",
+        "recover": "E"
+      },
+      "mirror_top_bottom": {
+        "default": "M",
+        "recover": "E"
+      },
+      "rotate_90_ccw": {
+        "default": "M",
+        "recover": "E"
+      },
+      "rotate_180": {
+        "default": "M",
+        "recover": "E"
+      },
+      "rotate_270_ccw": {
+        "default": "M",
+        "recover": "E"
+      },
+      "reflect_main_diagonal": {
+        "default": "M",
+        "recover": "E"
+      },
+      "reflect_anti_diagonal": {
+        "default": "M",
+        "recover": "E"
+      }
+    },
+    "wan-on1-28.mp4": {
+      "mirror_left_right": {
+        "default": "M",
+        "recover": "E"
+      },
+      "mirror_top_bottom": {
+        "default": "M",
+        "recover": "E"
+      },
+      "rotate_90_ccw": {
+        "default": "M",
+        "recover": "E"
+      },
+      "rotate_180": {
+        "default": "M",
+        "recover": "E"
+      },
+      "rotate_270_ccw": {
+        "default": "M",
+        "recover": "E"
+      },
+      "reflect_main_diagonal": {
+        "default": "M",
+        "recover": "E"
+      },
+      "reflect_anti_diagonal": {
+        "default": "M",
+        "recover": "E"
+      }
+    }
+  }
+}

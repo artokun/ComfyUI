@@ -1,0 +1,312 @@
+{
+  "suite": "extra",
+  "legend": {
+    "E": "exact full claim",
+    "M": "missing",
+    "W": "wrong",
+    "N": "negative remained null",
+    "F": "non-null negative"
+  },
+  "counts": {
+    "default": {
+      "on": {
+        "E": 7,
+        "M": 3,
+        "W": 0,
+        "N": 0,
+        "F": 0
+      },
+      "off": {
+        "E": 0,
+        "M": 0,
+        "W": 0,
+        "N": 10,
+        "F": 0
+      }
+    },
+    "recover": {
+      "on": {
+        "E": 9,
+        "M": 1,
+        "W": 0,
+        "N": 0,
+        "F": 0
+      },
+      "off": {
+        "E": 0,
+        "M": 0,
+        "W": 0,
+        "N": 10,
+        "F": 0
+      }
+    }
+  },
+  "counts_by_group": {
+    "extra": {
+      "default": {
+        "on": {
+          "E": 7,
+          "M": 3,
+          "W": 0,
+          "N": 0,
+          "F": 0
+        },
+        "off": {
+          "E": 0,
+          "M": 0,
+          "W": 0,
+          "N": 10,
+          "F": 0
+        }
+      },
+      "recover": {
+        "on": {
+          "E": 9,
+          "M": 1,
+          "W": 0,
+          "N": 0,
+          "F": 0
+        },
+        "off": {
+          "E": 0,
+          "M": 0,
+          "W": 0,
+          "N": 10,
+          "F": 0
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "group": "extra",
+      "edit": "Horizontal flip",
+      "value": null,
+      "size_px": {
+        "on": [
+          2048,
+          2048
+        ],
+        "off": [
+          2048,
+          2048
+        ]
+      },
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "extra",
+      "edit": "Rotate 0.5 degrees CCW, bicubic, fixed canvas, black fill",
+      "value": null,
+      "size_px": {
+        "on": [
+          2048,
+          2048
+        ],
+        "off": [
+          2048,
+          2048
+        ]
+      },
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "extra",
+      "edit": "Shift right 3 px and down 5 px, repeat edges",
+      "value": null,
+      "size_px": {
+        "on": [
+          2048,
+          2048
+        ],
+        "off": [
+          2048,
+          2048
+        ]
+      },
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "extra",
+      "edit": "Resize width to 90%, unchanged height, bicubic",
+      "value": null,
+      "size_px": {
+        "on": [
+          1843,
+          2048
+        ],
+        "off": [
+          1843,
+          2048
+        ]
+      },
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    },
+    {
+      "group": "extra",
+      "edit": "Pillow HSV hue +8 modulo 256",
+      "value": null,
+      "size_px": {
+        "on": [
+          2048,
+          2048
+        ],
+        "off": [
+          2048,
+          2048
+        ]
+      },
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "extra",
+      "edit": "Vignette RGB gain 1 - 0.15*(x^2+y^2), axes [-1,1]",
+      "value": null,
+      "size_px": {
+        "on": [
+          2048,
+          2048
+        ],
+        "off": [
+          2048,
+          2048
+        ]
+      },
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "extra",
+      "edit": "128 colors, median cut, no dithering",
+      "value": null,
+      "size_px": {
+        "on": [
+          2048,
+          2048
+        ],
+        "off": [
+          2048,
+          2048
+        ]
+      },
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "extra",
+      "edit": "3x3 median filter",
+      "value": null,
+      "size_px": {
+        "on": [
+          2048,
+          2048
+        ],
+        "off": [
+          2048,
+          2048
+        ]
+      },
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "extra",
+      "edit": "Add Poisson(4) minus 4 per RGB channel, PCG64 seed 20261230",
+      "value": null,
+      "size_px": {
+        "on": [
+          2048,
+          2048
+        ],
+        "off": [
+          2048,
+          2048
+        ]
+      },
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "extra",
+      "edit": "Bottom eighth, RGB gain 0.5",
+      "value": null,
+      "size_px": {
+        "on": [
+          2048,
+          2048
+        ],
+        "off": [
+          2048,
+          2048
+        ]
+      },
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    }
+  ]
+}

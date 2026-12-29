@@ -1,0 +1,26 @@
+{
+  "seed": 431220,
+  "checkpoint": "v1-5-pruned-emaonly-fp16.safetensors",
+  "prompt": "a photograph of a single tall white lighthouse with a red lantern room on a dramatic rocky headland, golden late afternoon light, teal ocean waves crashing against dark cliffs, flowering wild grasses, cumulus clouds, distant mist, coastal landscape photography, detailed textures, 35mm film, natural colors",
+  "negative": "painting, illustration, text, signature, watermark, logo, duplicate tower, blurry, low quality, tilted horizon",
+  "sampler": "dpmpp_2m",
+  "scheduler": "karras",
+  "cfg": 7,
+  "latents": {
+    "704": {
+      "steps": 30,
+      "denoise": 1.0,
+      "sha256": "2f7f9af6d8c44846af97830f2f37eef08cd3d3bbffa8822d138f0e1d2f065777"
+    },
+    "1000": {
+      "steps": 18,
+      "denoise": 0.29,
+      "sha256": "c33cf346fc324d45feb12a6dbf70dad392c06752e060d17f7428b1e3f69f20d7"
+    },
+    "1416": {
+      "steps": 16,
+      "denoise": 0.24,
+      "sha256": "076106df2a16fab2c30823bbec6512bd5bc56f4d514c5c6e79b0ac5d5247091a"
+    }
+  }
+}

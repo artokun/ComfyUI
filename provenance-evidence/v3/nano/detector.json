@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-29",
+  "checker": "https://synthid.com/",
+  "method": "Manual public UI observations. BP1 was read locally. Null Google fields indicate no usable verdict.",
+  "cases": [
+    {
+      "sample": "Original JPEG",
+      "file": "original.jpeg",
+      "sha256": "b0a8e607efa983c173905f036ee41a584dbf2559fac5f36b1f5468be970decc2",
+      "google_ai_synthid": true,
+      "content_credentials": true,
+      "bp1_default": "absent",
+      "bp1_recovery": "absent"
+    },
+    {
+      "sample": "Matched decode, BP1 off",
+      "file": "vae-off.png",
+      "sha256": "e13204227caca49e7382856e7af952158808ae9cc60e9c1c8fb36afdcb5a1c3f",
+      "google_ai_synthid": true,
+      "content_credentials": false,
+      "bp1_default": "absent",
+      "bp1_recovery": "absent"
+    },
+    {
+      "sample": "Matched decode, BP1 on",
+      "file": "vae-on.png",
+      "sha256": "a5b2a54b8ea0396dfeddeb3315680350b77f1daff529126191056e32301524f5",
+      "google_ai_synthid": true,
+      "content_credentials": false,
+      "bp1_default": "exact",
+      "bp1_recovery": "exact"
+    },
+    {
+      "sample": "BP1 before VAE",
+      "file": "both-before-vae.png",
+      "sha256": "29d79364c1ffd1684fad7d59d3134db996c71287527da05e2b96f1b9dea2e784",
+      "google_ai_synthid": true,
+      "content_credentials": false,
+      "bp1_default": "exact",
+      "bp1_recovery": "exact"
+    },
+    {
+      "sample": "Subsequent decode, BP1 off",
+      "file": "both-after-vae.png",
+      "sha256": "f4d549ee7716327ddaa487580599f75364487378de090012214a513cb83217a4",
+      "google_ai_synthid": null,
+      "content_credentials": null,
+      "bp1_default": "absent",
+      "bp1_recovery": "absent",
+      "reason": "SynthID Detector returned an error. Gemini verification reported a similar-image limit. Neither supplied a verdict."
+    }
+  ]
+}

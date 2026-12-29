@@ -1,0 +1,392 @@
+{
+  "images": {
+    "on": "ff5e22f8964fd11759220effae508e629d1ed169d48e6178ffd5d9a3eb18d019",
+    "off": "2bb00bd59b707dacb3e242f6e2023d9ddcae5a0a738f89d70c314786c57e74a9"
+  },
+  "crops": [
+    {
+      "flag": "on",
+      "x": 0,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 0,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": 85,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 0,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": 90,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 0,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": 95,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 204,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 204,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": 85,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 204,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": 90,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 204,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": 95,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 102,
+      "y": 102,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 102,
+      "y": 102,
+      "side": 500,
+      "jpeg_quality": 85,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 102,
+      "y": 102,
+      "side": 500,
+      "jpeg_quality": 90,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 102,
+      "y": 102,
+      "side": 500,
+      "jpeg_quality": 95,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 0,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 0,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": 85,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 0,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": 90,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 0,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": 95,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 204,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 204,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": 85,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 204,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": 90,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 204,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": 95,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 55,
+      "y": 124,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 55,
+      "y": 124,
+      "side": 500,
+      "jpeg_quality": 85,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 55,
+      "y": 124,
+      "side": 500,
+      "jpeg_quality": 90,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 55,
+      "y": 124,
+      "side": 500,
+      "jpeg_quality": 95,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 0,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 0,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": 85,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 0,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": 90,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 0,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": 95,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 204,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 204,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": 85,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 204,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": 90,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 204,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": 95,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 102,
+      "y": 102,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 102,
+      "y": 102,
+      "side": 500,
+      "jpeg_quality": 85,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 102,
+      "y": 102,
+      "side": 500,
+      "jpeg_quality": 90,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 102,
+      "y": 102,
+      "side": 500,
+      "jpeg_quality": 95,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 0,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 0,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": 85,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 0,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": 90,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 0,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": 95,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 204,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 204,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": 85,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 204,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": 90,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 204,
+      "y": 204,
+      "side": 500,
+      "jpeg_quality": 95,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 55,
+      "y": 124,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 55,
+      "y": 124,
+      "side": 500,
+      "jpeg_quality": 85,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 55,
+      "y": 124,
+      "side": 500,
+      "jpeg_quality": 90,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 55,
+      "y": 124,
+      "side": 500,
+      "jpeg_quality": 95,
+      "match": true
+    }
+  ]
+}

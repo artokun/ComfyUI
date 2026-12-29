@@ -1,0 +1,94 @@
+{
+  "commit": "fcad91b724671682fd3b65c2efeadff53459d013",
+  "latent_sha256": "c33cf346fc324d45feb12a6dbf70dad392c06752e060d17f7428b1e3f69f20d7",
+  "disable_metadata": true,
+  "resample": "1000 to 250 area, then 1000 via 4x_foolhardy_Remacri.pth",
+  "runs": [
+    {
+      "on": {
+        "original": {
+          "action": "created",
+          "assistive": false,
+          "uid": "8b8fa11e-1d23-4cd2-9bc2-f91412ea04a1",
+          "timestamp": "2026-12-29T17:28:00Z",
+          "provider": "Local ComfyUI test",
+          "system": "Stable Diffusion",
+          "version": "1.5",
+          "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+        },
+        "after_resize": null,
+        "save": {
+          "action": "created",
+          "assistive": false,
+          "uid": "8b8fa11e-1d23-4cd2-9bc2-f91412ea04a1",
+          "timestamp": "2026-12-29T17:28:00Z",
+          "provider": "Local ComfyUI test",
+          "system": "Stable Diffusion",
+          "version": "1.5",
+          "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+        },
+        "preview": {
+          "action": "created",
+          "assistive": false,
+          "uid": "8b8fa11e-1d23-4cd2-9bc2-f91412ea04a1",
+          "timestamp": "2026-12-29T17:28:00Z",
+          "provider": "Local ComfyUI test",
+          "system": "Stable Diffusion",
+          "version": "1.5",
+          "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+        },
+        "export_pixels_identical": true
+      },
+      "off": {
+        "original": null,
+        "after_resize": null,
+        "save": null,
+        "preview": null,
+        "export_pixels_identical": true
+      }
+    },
+    {
+      "on": {
+        "original": {
+          "action": "created",
+          "assistive": false,
+          "uid": "186376a5-3486-45f3-a125-8f0291cbdef7",
+          "timestamp": "2026-12-29T17:28:04Z",
+          "provider": "Local ComfyUI test",
+          "system": "Stable Diffusion",
+          "version": "1.5",
+          "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+        },
+        "after_resize": null,
+        "save": {
+          "action": "created",
+          "assistive": false,
+          "uid": "186376a5-3486-45f3-a125-8f0291cbdef7",
+          "timestamp": "2026-12-29T17:28:04Z",
+          "provider": "Local ComfyUI test",
+          "system": "Stable Diffusion",
+          "version": "1.5",
+          "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+        },
+        "preview": {
+          "action": "created",
+          "assistive": false,
+          "uid": "186376a5-3486-45f3-a125-8f0291cbdef7",
+          "timestamp": "2026-12-29T17:28:04Z",
+          "provider": "Local ComfyUI test",
+          "system": "Stable Diffusion",
+          "version": "1.5",
+          "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+        },
+        "export_pixels_identical": true
+      },
+      "off": {
+        "original": null,
+        "after_resize": null,
+        "save": null,
+        "preview": null,
+        "export_pixels_identical": true
+      }
+    }
+  ]
+}

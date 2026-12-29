@@ -1,0 +1,439 @@
+{
+  "seed": "BP1 placement lab public seed v1",
+  "method": [
+    "Both methods carry the same unsigned BP1 record per image, with the same pilot, shuffle, error correction and decoder. The lab HMAC-SHA256 maps each of 1600 tile cells to one pixel and one RGB channel. One LSB per complete 8x8 block, repeated every 320 pixels.",
+    "The LSB reader finds crop offsets by pilot correlation. v3 uses the production default reader with crop search. Neither receives a crop hint or expected record.",
+    "Measure RGB PSNR against original pixels and compare fresh metadata-free PNGs at compression level 4. JPEG uses 4:2:0. Take ten distinct 500px crops from each image before encoding each crop once.",
+    "The first six positions are four corners, center and an offset. Four more start on odd pixel coordinates. All scores require the complete JSON object."
+  ],
+  "limits": [
+    "Two individual stills, one fixed public seed, one record each. Crops are correlated. Lossy recovery depends on image content, carrier design and codec settings.",
+    "HMAC acts only on cell numbers. The public seed permits anyone to reproduce placement. No secret message tag, content binding or digital signature is included.",
+    "Authenticating the issuer and file would require separate verification, such as a signed manifest that binds the claim to the media and validates against a trusted credential."
+  ],
+  "references": [
+    "https://csrc.nist.gov/pubs/fips/198-1/final",
+    "https://csrc.nist.gov/pubs/fips/186-5/final"
+  ],
+  "legend": {
+    "E": "exact record",
+    "M": "missing",
+    "W": "wrong record",
+    "N": "control null",
+    "F": "control non-null"
+  },
+  "versions": {
+    "python": "3.12.11",
+    "numpy": "2.6.0",
+    "pillow": "13.0.0",
+    "jpeg": "6.2"
+  },
+  "script_sha256": "d778672af908e0132975da1e9018d2c9d5f98a6d4e0c0daa9514852b0526bf50",
+  "alpha": "Both readers recovered the complete record after a 512x512 RGBA PNG round trip. All alpha bytes matched.",
+  "images": {
+    "krea2": {
+      "source_rgb_sha256": "98d601368f6d59fbfc6ccab75e13902cd848a71e89c931f63193db7d9354d863",
+      "side": 1024,
+      "packet_sha256": "b1e60876d2bc9c66712a2e7a382ea9ff33456e770540e9ca757865d94d1b9738",
+      "crop_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          524,
+          0
+        ],
+        [
+          0,
+          524
+        ],
+        [
+          524,
+          524
+        ],
+        [
+          262,
+          262
+        ],
+        [
+          141,
+          319
+        ],
+        [
+          69,
+          111
+        ],
+        [
+          413,
+          179
+        ],
+        [
+          319,
+          429
+        ],
+        [
+          205,
+          47
+        ]
+      ],
+      "original_png_bytes": 1126414,
+      "lsb": {
+        "psnr_db": 73.9556,
+        "max_change": 1,
+        "changed_pixels": 8227,
+        "png_bytes": 1130214,
+        "png_delta": 3800,
+        "growth_pct": 0.33735
+      },
+      "v3": {
+        "psnr_db": 48.3465,
+        "max_change": 4,
+        "changed_pixels": 504269,
+        "png_bytes": 1199825,
+        "png_delta": 73411,
+        "growth_pct": 6.51723
+      },
+      "tests": {
+        "png": {
+          "full": {
+            "lsb": {
+              "E": 1
+            },
+            "v3": {
+              "E": 1
+            },
+            "lsb_control": {
+              "N": 1
+            },
+            "v3_control": {
+              "N": 1
+            }
+          },
+          "crop500": {
+            "lsb": {
+              "E": 10
+            },
+            "v3": {
+              "E": 10
+            },
+            "lsb_control": {
+              "N": 10
+            },
+            "v3_control": {
+              "N": 10
+            }
+          }
+        },
+        "jpeg95": {
+          "full": {
+            "lsb": {
+              "M": 1
+            },
+            "v3": {
+              "E": 1
+            },
+            "lsb_control": {
+              "N": 1
+            },
+            "v3_control": {
+              "N": 1
+            }
+          },
+          "crop500": {
+            "lsb": {
+              "M": 10
+            },
+            "v3": {
+              "E": 10
+            },
+            "lsb_control": {
+              "N": 10
+            },
+            "v3_control": {
+              "N": 10
+            }
+          }
+        },
+        "jpeg90": {
+          "full": {
+            "lsb": {
+              "M": 1
+            },
+            "v3": {
+              "E": 1
+            },
+            "lsb_control": {
+              "N": 1
+            },
+            "v3_control": {
+              "N": 1
+            }
+          },
+          "crop500": {
+            "lsb": {
+              "M": 10
+            },
+            "v3": {
+              "E": 10
+            },
+            "lsb_control": {
+              "N": 10
+            },
+            "v3_control": {
+              "N": 10
+            }
+          }
+        },
+        "jpeg85": {
+          "full": {
+            "lsb": {
+              "M": 1
+            },
+            "v3": {
+              "E": 1
+            },
+            "lsb_control": {
+              "N": 1
+            },
+            "v3_control": {
+              "N": 1
+            }
+          },
+          "crop500": {
+            "lsb": {
+              "M": 10
+            },
+            "v3": {
+              "E": 10
+            },
+            "lsb_control": {
+              "N": 10
+            },
+            "v3_control": {
+              "N": 10
+            }
+          }
+        }
+      }
+    },
+    "minimax-h3": {
+      "source_rgb_sha256": "77772afad66b8d84a59e615735f34d7ce531dfdb852df6c2357928799c7f0f25",
+      "side": 2048,
+      "packet_sha256": "383750e31fd6c7cbc9105ba45ff8074cc67f1809e0f18e6d4bf479128b7915f8",
+      "crop_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          1548,
+          0
+        ],
+        [
+          0,
+          1548
+        ],
+        [
+          1548,
+          1548
+        ],
+        [
+          774,
+          774
+        ],
+        [
+          417,
+          944
+        ],
+        [
+          201,
+          325
+        ],
+        [
+          1223,
+          527
+        ],
+        [
+          945,
+          1269
+        ],
+        [
+          603,
+          139
+        ]
+      ],
+      "original_png_bytes": 7404382,
+      "lsb": {
+        "psnr_db": 73.9855,
+        "max_change": 1,
+        "changed_pixels": 32682,
+        "png_bytes": 7408004,
+        "png_delta": 3622,
+        "growth_pct": 0.04892
+      },
+      "v3": {
+        "psnr_db": 47.6501,
+        "max_change": 5,
+        "changed_pixels": 1990120,
+        "png_bytes": 7465497,
+        "png_delta": 61115,
+        "growth_pct": 0.82539
+      },
+      "tests": {
+        "png": {
+          "full": {
+            "lsb": {
+              "E": 1
+            },
+            "v3": {
+              "E": 1
+            },
+            "lsb_control": {
+              "N": 1
+            },
+            "v3_control": {
+              "N": 1
+            }
+          },
+          "crop500": {
+            "lsb": {
+              "E": 10
+            },
+            "v3": {
+              "E": 10
+            },
+            "lsb_control": {
+              "N": 10
+            },
+            "v3_control": {
+              "N": 10
+            }
+          }
+        },
+        "jpeg95": {
+          "full": {
+            "lsb": {
+              "M": 1
+            },
+            "v3": {
+              "E": 1
+            },
+            "lsb_control": {
+              "N": 1
+            },
+            "v3_control": {
+              "N": 1
+            }
+          },
+          "crop500": {
+            "lsb": {
+              "M": 10
+            },
+            "v3": {
+              "E": 10
+            },
+            "lsb_control": {
+              "N": 10
+            },
+            "v3_control": {
+              "N": 10
+            }
+          }
+        },
+        "jpeg90": {
+          "full": {
+            "lsb": {
+              "M": 1
+            },
+            "v3": {
+              "E": 1
+            },
+            "lsb_control": {
+              "N": 1
+            },
+            "v3_control": {
+              "N": 1
+            }
+          },
+          "crop500": {
+            "lsb": {
+              "M": 10
+            },
+            "v3": {
+              "E": 10
+            },
+            "lsb_control": {
+              "N": 10
+            },
+            "v3_control": {
+              "N": 10
+            }
+          }
+        },
+        "jpeg85": {
+          "full": {
+            "lsb": {
+              "M": 1
+            },
+            "v3": {
+              "E": 1
+            },
+            "lsb_control": {
+              "N": 1
+            },
+            "v3_control": {
+              "N": 1
+            }
+          },
+          "crop500": {
+            "lsb": {
+              "M": 10
+            },
+            "v3": {
+              "E": 10
+            },
+            "lsb_control": {
+              "N": 10
+            },
+            "v3_control": {
+              "N": 10
+            }
+          }
+        }
+      }
+    }
+  },
+  "video": {
+    "method": "One decoded Wan H.264 control, 17 frames at 704x400, re-encoded at 12 fps, 4:2:0, CRF 23. LSB sums aligned votes over frames. v3 uses the production clip reader.",
+    "pyav": "19.1.0",
+    "results": {
+      "control": {
+        "raw": {
+          "lsb": "N",
+          "v3": "N"
+        },
+        "h264": {
+          "lsb": "N",
+          "v3": "N"
+        }
+      },
+      "lsb": {
+        "raw": {
+          "lsb": "E"
+        },
+        "h264": {
+          "lsb": "M"
+        }
+      },
+      "v3": {
+        "raw": {
+          "v3": "E"
+        },
+        "h264": {
+          "v3": "E"
+        }
+      }
+    }
+  }
+}

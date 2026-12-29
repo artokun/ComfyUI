@@ -1,0 +1,611 @@
+{
+  "versions": {
+    "python": "3.12.11",
+    "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "legend": {
+    "E": "exact full claim",
+    "M": "missing",
+    "W": "wrong",
+    "N": "negative remained null",
+    "F": "non-null negative"
+  },
+  "method": "Decode original MP4 as native yuv420p. Select either even or odd zero-based frame indices. Encode each selection independently at CRF 23 and 28 with libx264 medium, yuv420p and original FPS. Verify codec, size, pixel format, frame count and frame rate. Compare all reads with the original reference after every read has been collected.",
+  "frame_indices_by_source_length": {
+    "17": {
+      "even": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "odd": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ]
+    },
+    "24": {
+      "even": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ],
+      "odd": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23
+      ]
+    }
+  },
+  "verified_encoded_clips": 88,
+  "counts": {
+    "original": {
+      "E": 16,
+      "M": 0,
+      "W": 0,
+      "N": 6,
+      "F": 0
+    },
+    "even_to_crf23": {
+      "E": 16,
+      "M": 0,
+      "W": 0,
+      "N": 6,
+      "F": 0
+    },
+    "even_to_crf28": {
+      "E": 16,
+      "M": 0,
+      "W": 0,
+      "N": 6,
+      "F": 0
+    },
+    "odd_to_crf23": {
+      "E": 16,
+      "M": 0,
+      "W": 0,
+      "N": 6,
+      "F": 0
+    },
+    "odd_to_crf28": {
+      "E": 16,
+      "M": 0,
+      "W": 0,
+      "N": 6,
+      "F": 0
+    }
+  },
+  "counts_by_source_crf": {
+    "0": {
+      "original": {
+        "E": 2,
+        "M": 0,
+        "W": 0,
+        "N": 0,
+        "F": 0
+      },
+      "even_to_crf23": {
+        "E": 2,
+        "M": 0,
+        "W": 0,
+        "N": 0,
+        "F": 0
+      },
+      "even_to_crf28": {
+        "E": 2,
+        "M": 0,
+        "W": 0,
+        "N": 0,
+        "F": 0
+      },
+      "odd_to_crf23": {
+        "E": 2,
+        "M": 0,
+        "W": 0,
+        "N": 0,
+        "F": 0
+      },
+      "odd_to_crf28": {
+        "E": 2,
+        "M": 0,
+        "W": 0,
+        "N": 0,
+        "F": 0
+      }
+    },
+    "18": {
+      "original": {
+        "E": 2,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      },
+      "even_to_crf23": {
+        "E": 2,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      },
+      "even_to_crf28": {
+        "E": 2,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      },
+      "odd_to_crf23": {
+        "E": 2,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      },
+      "odd_to_crf28": {
+        "E": 2,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      }
+    },
+    "23": {
+      "original": {
+        "E": 6,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      },
+      "even_to_crf23": {
+        "E": 6,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      },
+      "even_to_crf28": {
+        "E": 6,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      },
+      "odd_to_crf23": {
+        "E": 6,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      },
+      "odd_to_crf28": {
+        "E": 6,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      }
+    },
+    "28": {
+      "original": {
+        "E": 6,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      },
+      "even_to_crf23": {
+        "E": 6,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      },
+      "even_to_crf28": {
+        "E": 6,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      },
+      "odd_to_crf23": {
+        "E": 6,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      },
+      "odd_to_crf28": {
+        "E": 6,
+        "M": 0,
+        "W": 0,
+        "N": 2,
+        "F": 0
+      }
+    }
+  },
+  "rows": {
+    "pan-off-18.mp4": {
+      "source_crf": 18,
+      "frame_count": 24,
+      "size_px": [
+        1024,
+        576
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "N",
+        "even_to_crf23": "N",
+        "even_to_crf28": "N",
+        "odd_to_crf23": "N",
+        "odd_to_crf28": "N"
+      }
+    },
+    "pan-off-23.mp4": {
+      "source_crf": 23,
+      "frame_count": 24,
+      "size_px": [
+        1024,
+        576
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "N",
+        "even_to_crf23": "N",
+        "even_to_crf28": "N",
+        "odd_to_crf23": "N",
+        "odd_to_crf28": "N"
+      }
+    },
+    "pan-off-28.mp4": {
+      "source_crf": 28,
+      "frame_count": 24,
+      "size_px": [
+        1024,
+        576
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "N",
+        "even_to_crf23": "N",
+        "even_to_crf28": "N",
+        "odd_to_crf23": "N",
+        "odd_to_crf28": "N"
+      }
+    },
+    "pan-on1-0.mp4": {
+      "source_crf": 0,
+      "frame_count": 24,
+      "size_px": [
+        1024,
+        576
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "pan-on1-18.mp4": {
+      "source_crf": 18,
+      "frame_count": 24,
+      "size_px": [
+        1024,
+        576
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "pan-on1-23.mp4": {
+      "source_crf": 23,
+      "frame_count": 24,
+      "size_px": [
+        1024,
+        576
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "pan-on1-28.mp4": {
+      "source_crf": 28,
+      "frame_count": 24,
+      "size_px": [
+        1024,
+        576
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "pan-on2-23.mp4": {
+      "source_crf": 23,
+      "frame_count": 24,
+      "size_px": [
+        1024,
+        576
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "pan-on2-28.mp4": {
+      "source_crf": 28,
+      "frame_count": 24,
+      "size_px": [
+        1024,
+        576
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "pan-on3-23.mp4": {
+      "source_crf": 23,
+      "frame_count": 24,
+      "size_px": [
+        1024,
+        576
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "pan-on3-28.mp4": {
+      "source_crf": 28,
+      "frame_count": 24,
+      "size_px": [
+        1024,
+        576
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "wan-off-18.mp4": {
+      "source_crf": 18,
+      "frame_count": 17,
+      "size_px": [
+        704,
+        400
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "N",
+        "even_to_crf23": "N",
+        "even_to_crf28": "N",
+        "odd_to_crf23": "N",
+        "odd_to_crf28": "N"
+      }
+    },
+    "wan-off-23.mp4": {
+      "source_crf": 23,
+      "frame_count": 17,
+      "size_px": [
+        704,
+        400
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "N",
+        "even_to_crf23": "N",
+        "even_to_crf28": "N",
+        "odd_to_crf23": "N",
+        "odd_to_crf28": "N"
+      }
+    },
+    "wan-off-28.mp4": {
+      "source_crf": 28,
+      "frame_count": 17,
+      "size_px": [
+        704,
+        400
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "N",
+        "even_to_crf23": "N",
+        "even_to_crf28": "N",
+        "odd_to_crf23": "N",
+        "odd_to_crf28": "N"
+      }
+    },
+    "wan-on1-0.mp4": {
+      "source_crf": 0,
+      "frame_count": 17,
+      "size_px": [
+        704,
+        400
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "wan-on1-18.mp4": {
+      "source_crf": 18,
+      "frame_count": 17,
+      "size_px": [
+        704,
+        400
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "wan-on1-23.mp4": {
+      "source_crf": 23,
+      "frame_count": 17,
+      "size_px": [
+        704,
+        400
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "wan-on1-28.mp4": {
+      "source_crf": 28,
+      "frame_count": 17,
+      "size_px": [
+        704,
+        400
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "wan-on2-23.mp4": {
+      "source_crf": 23,
+      "frame_count": 17,
+      "size_px": [
+        704,
+        400
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "wan-on2-28.mp4": {
+      "source_crf": 28,
+      "frame_count": 17,
+      "size_px": [
+        704,
+        400
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "wan-on3-23.mp4": {
+      "source_crf": 23,
+      "frame_count": 17,
+      "size_px": [
+        704,
+        400
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    },
+    "wan-on3-28.mp4": {
+      "source_crf": 28,
+      "frame_count": 17,
+      "size_px": [
+        704,
+        400
+      ],
+      "fps": "12/1",
+      "reads": {
+        "original": "E",
+        "even_to_crf23": "E",
+        "even_to_crf28": "E",
+        "odd_to_crf23": "E",
+        "odd_to_crf28": "E"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "krea2",
+  "record": {
+    "action": "created",
+    "assistive": false,
+    "uid": "37be2f96-0ac7-4cb5-96e1-d66c2c4b66d0",
+    "timestamp": "2026-12-29T16:29:15Z",
+    "provider": "Krea",
+    "system": "Krea",
+    "version": "2 Turbo",
+    "model_id": "krea2_turbo_int8_convrot.safetensors"
+  },
+  "side": 1024,
+  "profile": [
+    2856,
+    -1
+  ],
+  "sky_box": [
+    16,
+    16,
+    208,
+    208
+  ],
+  "psnr_db": 48.34650702832881,
+  "sky_psnr_db": 48.863642100429075,
+  "sky_rms": 0.9190900731157963,
+  "sky_max": 3,
+  "sky_unchanged": 0.4612630208333333,
+  "vertical_rms": 2.2648470541079282e-17,
+  "max_change": 4
+}

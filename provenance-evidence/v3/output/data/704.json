@@ -1,0 +1,31 @@
+{
+  "name": "704",
+  "record": {
+    "action": "created",
+    "assistive": false,
+    "uid": "3fba4fc2-7757-42cc-9dac-c37997d288db",
+    "timestamp": "2026-12-29T15:21:37Z",
+    "provider": "Local ComfyUI test",
+    "system": "Stable Diffusion",
+    "version": "1.5",
+    "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+  },
+  "side": 704,
+  "profile": [
+    2856,
+    -1
+  ],
+  "sky_box": [
+    16,
+    16,
+    208,
+    208
+  ],
+  "psnr_db": 48.07019901066444,
+  "sky_psnr_db": 48.98928726550939,
+  "sky_rms": 0.905890733385287,
+  "sky_max": 2,
+  "sky_unchanged": 0.4544270833333333,
+  "vertical_rms": 2.1723859844096618e-17,
+  "max_change": 3
+}

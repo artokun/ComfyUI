@@ -1,0 +1,227 @@
+{
+  "versions": {
+    "python": "3.12.11",
+    "Pillow": "13.0.0",
+    "jpeg": "6.2"
+  },
+  "source": "minimax-h3",
+  "source_size_px": [
+    2048,
+    2048
+  ],
+  "crop_size_px": [
+    500,
+    500
+  ],
+  "jpeg_quality": 85,
+  "subsampling": "4:2:0",
+  "modes": [
+    "default",
+    "recover"
+  ],
+  "controls": "Original on claim present and consistent in selected modes. Original off null.",
+  "method": "Each zero-based (x,y) denotes the top-left of a 500 x 500 crop taken directly from the original RGB source. No resizing. Encode once and pass the actual JPEG to the reader. Q90 requested positions are primary. Count holdouts separately. Exact matches compare full JSON objects.",
+  "legend": {
+    "E": "exact full claim",
+    "M": "missing",
+    "W": "wrong",
+    "N": "negative remained null",
+    "F": "non-null negative"
+  },
+  "counts_by_group": {
+    "requested": {
+      "default": {
+        "E": 6,
+        "M": 0,
+        "W": 0,
+        "N": 6,
+        "F": 0
+      },
+      "recover": {
+        "E": 6,
+        "M": 0,
+        "W": 0,
+        "N": 6,
+        "F": 0
+      }
+    },
+    "holdout": {
+      "default": {
+        "E": 4,
+        "M": 0,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      },
+      "recover": {
+        "E": 4,
+        "M": 0,
+        "W": 0,
+        "N": 4,
+        "F": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "group": "requested",
+      "position": "top-left",
+      "xy": [
+        0,
+        0
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "requested",
+      "position": "top-right",
+      "xy": [
+        1548,
+        0
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "requested",
+      "position": "bottom-left",
+      "xy": [
+        0,
+        1548
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "requested",
+      "position": "bottom-right",
+      "xy": [
+        1548,
+        1548
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "requested",
+      "position": "center",
+      "xy": [
+        774,
+        774
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "requested",
+      "position": "offset-27-61",
+      "xy": [
+        417,
+        944
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "holdout",
+      "position": "odd-13-21",
+      "xy": [
+        201,
+        325
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "holdout",
+      "position": "odd-79-34",
+      "xy": [
+        1223,
+        527
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "holdout",
+      "position": "odd-61-82",
+      "xy": [
+        945,
+        1269
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "group": "holdout",
+      "position": "odd-39-9",
+      "xy": [
+        603,
+        139
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "minimax-h3",
+  "record": {
+    "action": "created",
+    "assistive": false,
+    "uid": "6b5fde7c-2701-4a3e-a6ae-31c081cebeee",
+    "timestamp": "2026-12-29T16:55:04Z",
+    "provider": "MiniMax",
+    "system": "MiniMax H3 Image",
+    "version": "H3",
+    "model_id": "minimax_h3_image_pruned_int8_convrot.safetensors"
+  },
+  "side": 2048,
+  "profile": [
+    3060,
+    -1
+  ],
+  "sky_box": [
+    16,
+    16,
+    208,
+    208
+  ],
+  "psnr_db": 47.65006476505163,
+  "sky_psnr_db": 48.12986123158546,
+  "sky_rms": 1.0001085010582047,
+  "sky_max": 4,
+  "sky_unchanged": 0.4933810763888889,
+  "vertical_rms": 2.3455170416461372e-17,
+  "max_change": 5
+}

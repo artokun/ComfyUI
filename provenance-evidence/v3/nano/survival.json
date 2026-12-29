@@ -1,0 +1,68 @@
+{
+  "method": [
+    "Use the original 2048x2048 oriented RGB pixels. Embed one new BP1 record with the same operator-supplied labels as the previous test.",
+    "Read the lossless PNG before encoding. Core VAEEncode consumes those marked RGB bytes. The same SD 1.5 VAE and seed produce a distinct saved latent.",
+    "Run core VAEDecode once with embed_provenance=False. No diffusion sampling or export repair. Read both saved PNGs in default and recovery modes and compare every field.",
+    "The BP1 reader cannot determine whether another watermark exists or survived. This is a single-image test."
+  ],
+  "setup": {
+    "source_model": "Nano Banana 3",
+    "processor": "ComfyUI VAE Decode",
+    "action": "altered",
+    "checkpoint": "v1-5-pruned-emaonly-fp16.safetensors",
+    "checkpoint_sha256": "e9476a13728cd75d8279f6ec8bad753a66a1957ca375a1464dc63b37db6e3916",
+    "seed": 431220,
+    "distinct_latent": true,
+    "writer_on_decode": false,
+    "script_sha256": "4f7a89a8136b5605df6ec4082f7c656f79b965ab6dbb3453c9c995f1d544cddb",
+    "roundtrip_script_sha256": "afd437f957c9ea2ee98dd6663e4c01867baa7cb9c3eb293f6b60c8bd58eb271f",
+    "comfyui": "0.50.0",
+    "binary_sha256": "ef5030f84da6b13fa41d9e6188eb2aa8b8f7ac2702896234f8fc3d1cb311153d"
+  },
+  "before_vae": {
+    "default": "exact",
+    "recovery": "exact",
+    "recovery_method": "direct_or_crop"
+  },
+  "after_vae": {
+    "default": "missing",
+    "recovery": "missing",
+    "recovery_method": null
+  },
+  "original_to_before": {
+    "psnr_db": 48.2537,
+    "rmse": 0.98595,
+    "mae": 0.61992,
+    "max_abs_change": 4,
+    "changed_pixels": 1949431,
+    "changed_pixel_pct": 46.47806
+  },
+  "before_to_after": {
+    "psnr_db": 22.2172,
+    "rmse": 19.75508,
+    "mae": 11.60777,
+    "max_abs_change": 214,
+    "changed_pixels": 4176526,
+    "changed_pixel_pct": 99.57614
+  },
+  "original_to_after": {
+    "psnr_db": 22.222,
+    "rmse": 19.74423,
+    "mae": 11.59144,
+    "max_abs_change": 212,
+    "changed_pixels": 4176407,
+    "changed_pixel_pct": 99.5733
+  },
+  "unmarked_input_decode_to_marked_input_decode": {
+    "psnr_db": 32.6235,
+    "rmse": 5.96162,
+    "mae": 3.30322,
+    "max_abs_change": 157,
+    "changed_pixels": 4109671,
+    "changed_pixel_pct": 97.98219
+  },
+  "png_bytes": {
+    "before": 7206764,
+    "after": 7677155
+  }
+}

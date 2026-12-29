@@ -1,0 +1,429 @@
+{
+  "source": "krea2",
+  "size_px": [
+    1024,
+    1024
+  ],
+  "crop_xy": [
+    299,
+    225
+  ],
+  "crop_side_px": 500,
+  "versions": {
+    "python": "3.12.11",
+    "Pillow": "13.0.0",
+    "jpeg": "6.2"
+  },
+  "legend": {
+    "E": "exact full claim",
+    "M": "missing",
+    "W": "wrong",
+    "N": "negative remained null",
+    "F": "non-null negative"
+  },
+  "tilts_ccw_degrees": [
+    -1,
+    0.25,
+    1,
+    2
+  ],
+  "method": "Start each transform from original RGB or a fixed 500 px off-grid square. Apply one exact orientation by transposition or one tilt by bicubic rotation with a fixed canvas and black fill. Encode the full image as a metadata-free PNG or the transformed crop once as a Q90 JPEG with 4:2:0 sampling. Read each file twice and compare to its original on or off claim. Identity re-exports are counted separately.",
+  "tests": {
+    "full_png": {
+      "counts_by_group": {
+        "identity": {
+          "default": {
+            "E": 1,
+            "M": 0,
+            "W": 0,
+            "N": 1,
+            "F": 0
+          },
+          "recover": {
+            "E": 1,
+            "M": 0,
+            "W": 0,
+            "N": 1,
+            "F": 0
+          }
+        },
+        "orientation": {
+          "default": {
+            "E": 0,
+            "M": 7,
+            "W": 0,
+            "N": 7,
+            "F": 0
+          },
+          "recover": {
+            "E": 7,
+            "M": 0,
+            "W": 0,
+            "N": 7,
+            "F": 0
+          }
+        },
+        "tilt": {
+          "default": {
+            "E": 0,
+            "M": 4,
+            "W": 0,
+            "N": 4,
+            "F": 0
+          },
+          "recover": {
+            "E": 4,
+            "M": 0,
+            "W": 0,
+            "N": 4,
+            "F": 0
+          }
+        }
+      },
+      "rows": [
+        {
+          "group": "identity",
+          "edit": "identity",
+          "default": {
+            "on": "E",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "mirror_left_right",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "mirror_top_bottom",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "rotate_90_ccw",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "rotate_180",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "rotate_270_ccw",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "reflect_main_diagonal",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "reflect_anti_diagonal",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "tilt",
+          "edit": "rotate_-1_degrees_ccw",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "tilt",
+          "edit": "rotate_0.25_degrees_ccw",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "tilt",
+          "edit": "rotate_1_degrees_ccw",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "tilt",
+          "edit": "rotate_2_degrees_ccw",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        }
+      ]
+    },
+    "crop_jpeg": {
+      "counts_by_group": {
+        "identity": {
+          "default": {
+            "E": 1,
+            "M": 0,
+            "W": 0,
+            "N": 1,
+            "F": 0
+          },
+          "recover": {
+            "E": 1,
+            "M": 0,
+            "W": 0,
+            "N": 1,
+            "F": 0
+          }
+        },
+        "orientation": {
+          "default": {
+            "E": 0,
+            "M": 7,
+            "W": 0,
+            "N": 7,
+            "F": 0
+          },
+          "recover": {
+            "E": 7,
+            "M": 0,
+            "W": 0,
+            "N": 7,
+            "F": 0
+          }
+        },
+        "tilt": {
+          "default": {
+            "E": 1,
+            "M": 3,
+            "W": 0,
+            "N": 4,
+            "F": 0
+          },
+          "recover": {
+            "E": 4,
+            "M": 0,
+            "W": 0,
+            "N": 4,
+            "F": 0
+          }
+        }
+      },
+      "rows": [
+        {
+          "group": "identity",
+          "edit": "identity",
+          "default": {
+            "on": "E",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "mirror_left_right",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "mirror_top_bottom",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "rotate_90_ccw",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "rotate_180",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "rotate_270_ccw",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "reflect_main_diagonal",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "orientation",
+          "edit": "reflect_anti_diagonal",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "tilt",
+          "edit": "rotate_-1_degrees_ccw",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "tilt",
+          "edit": "rotate_0.25_degrees_ccw",
+          "default": {
+            "on": "E",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "tilt",
+          "edit": "rotate_1_degrees_ccw",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        },
+        {
+          "group": "tilt",
+          "edit": "rotate_2_degrees_ccw",
+          "default": {
+            "on": "M",
+            "off": "N"
+          },
+          "recover": {
+            "on": "E",
+            "off": "N"
+          }
+        }
+      ]
+    }
+  }
+}

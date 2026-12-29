@@ -1,0 +1,55 @@
+{
+  "versions": {
+    "python": "3.12.11",
+    "Pillow": "13.0.0",
+    "numpy": "2.6.0",
+    "jpeg": "6.2",
+    "webp": "1.6.0"
+  },
+  "inputs": {
+    "on": {
+      "format": "PNG",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "mode": "RGB"
+    },
+    "off": {
+      "format": "PNG",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "mode": "RGB"
+    },
+    "original": {
+      "format": "JPEG",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "mode": "RGB"
+    }
+  },
+  "legend": {
+    "E": "exact full claim",
+    "M": "missing",
+    "W": "wrong",
+    "N": "negative remained null",
+    "F": "non-null negative"
+  },
+  "reads": {
+    "default": {
+      "on": "E",
+      "off": "N",
+      "original": "N"
+    },
+    "recover": {
+      "on": "E",
+      "off": "N",
+      "original": "N"
+    }
+  },
+  "method": "Read the three untouched files directly. Use the complete VAE-on claim as the reference for its derivatives. Require null on the VAE-off image and its edits. The unedited original is an additional negative. E on the VAE-on control denotes agreement between default and recovery."
+}

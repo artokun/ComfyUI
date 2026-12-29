@@ -1,0 +1,207 @@
+{
+  "commit": "062e23fe67107798d8a15a966bf3d0a28942134a",
+  "example": {
+    "1": {
+      "class_type": "LoadVideo",
+      "inputs": {
+        "file": "wan-on1-28.mp4"
+      }
+    },
+    "2": {
+      "class_type": "GetVideoComponents",
+      "inputs": {
+        "video": [
+          "1",
+          0
+        ]
+      }
+    },
+    "3": {
+      "class_type": "ReadVideoProvenance",
+      "inputs": {
+        "images": [
+          "2",
+          0
+        ]
+      }
+    },
+    "4": {
+      "class_type": "PreviewAny",
+      "inputs": {
+        "source": [
+          "3",
+          0
+        ]
+      }
+    }
+  },
+  "records": {
+    "pan-off-18.mp4": null,
+    "pan-off-23.mp4": null,
+    "pan-off-28.mp4": null,
+    "pan-on1-0.mp4": {
+      "action": "created",
+      "assistive": false,
+      "uid": "c256555e-6f9d-4ffc-abee-f1cb40c2f649",
+      "timestamp": "2026-12-29T16:27:39Z",
+      "provider": "Local ComfyUI test",
+      "system": "Stable Diffusion",
+      "version": "1.5",
+      "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+    },
+    "pan-on1-18.mp4": {
+      "action": "created",
+      "assistive": false,
+      "uid": "c256555e-6f9d-4ffc-abee-f1cb40c2f649",
+      "timestamp": "2026-12-29T16:27:39Z",
+      "provider": "Local ComfyUI test",
+      "system": "Stable Diffusion",
+      "version": "1.5",
+      "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+    },
+    "pan-on1-23.mp4": {
+      "action": "created",
+      "assistive": false,
+      "uid": "c256555e-6f9d-4ffc-abee-f1cb40c2f649",
+      "timestamp": "2026-12-29T16:27:39Z",
+      "provider": "Local ComfyUI test",
+      "system": "Stable Diffusion",
+      "version": "1.5",
+      "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+    },
+    "pan-on1-28.mp4": {
+      "action": "created",
+      "assistive": false,
+      "uid": "c256555e-6f9d-4ffc-abee-f1cb40c2f649",
+      "timestamp": "2026-12-29T16:27:39Z",
+      "provider": "Local ComfyUI test",
+      "system": "Stable Diffusion",
+      "version": "1.5",
+      "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+    },
+    "pan-on2-23.mp4": {
+      "action": "created",
+      "assistive": false,
+      "uid": "ad18e387-ca63-4bb0-acf6-080f3e2dfe0a",
+      "timestamp": "2026-12-29T16:27:42Z",
+      "provider": "Local ComfyUI test",
+      "system": "Stable Diffusion",
+      "version": "1.5",
+      "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+    },
+    "pan-on2-28.mp4": {
+      "action": "created",
+      "assistive": false,
+      "uid": "ad18e387-ca63-4bb0-acf6-080f3e2dfe0a",
+      "timestamp": "2026-12-29T16:27:42Z",
+      "provider": "Local ComfyUI test",
+      "system": "Stable Diffusion",
+      "version": "1.5",
+      "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+    },
+    "pan-on3-23.mp4": {
+      "action": "created",
+      "assistive": false,
+      "uid": "e19f5737-1440-4348-b436-c222948f38bd",
+      "timestamp": "2026-12-29T16:27:45Z",
+      "provider": "Local ComfyUI test",
+      "system": "Stable Diffusion",
+      "version": "1.5",
+      "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+    },
+    "pan-on3-28.mp4": {
+      "action": "created",
+      "assistive": false,
+      "uid": "e19f5737-1440-4348-b436-c222948f38bd",
+      "timestamp": "2026-12-29T16:27:45Z",
+      "provider": "Local ComfyUI test",
+      "system": "Stable Diffusion",
+      "version": "1.5",
+      "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+    },
+    "wan-off-18.mp4": null,
+    "wan-off-23.mp4": null,
+    "wan-off-28.mp4": null,
+    "wan-on1-0.mp4": {
+      "action": "altered",
+      "assistive": false,
+      "uid": "42b8153e-0533-41e2-8f7e-c4fd8a8e4847",
+      "timestamp": "2026-12-29T16:27:28Z",
+      "provider": "Local ComfyUI test",
+      "system": "Wan VAE",
+      "version": "2.1",
+      "model_id": "wan_2.1_vae.safetensors"
+    },
+    "wan-on1-18.mp4": {
+      "action": "altered",
+      "assistive": false,
+      "uid": "42b8153e-0533-41e2-8f7e-c4fd8a8e4847",
+      "timestamp": "2026-12-29T16:27:28Z",
+      "provider": "Local ComfyUI test",
+      "system": "Wan VAE",
+      "version": "2.1",
+      "model_id": "wan_2.1_vae.safetensors"
+    },
+    "wan-on1-23.mp4": {
+      "action": "altered",
+      "assistive": false,
+      "uid": "42b8153e-0533-41e2-8f7e-c4fd8a8e4847",
+      "timestamp": "2026-12-29T16:27:28Z",
+      "provider": "Local ComfyUI test",
+      "system": "Wan VAE",
+      "version": "2.1",
+      "model_id": "wan_2.1_vae.safetensors"
+    },
+    "wan-on1-28.mp4": {
+      "action": "altered",
+      "assistive": false,
+      "uid": "42b8153e-0533-41e2-8f7e-c4fd8a8e4847",
+      "timestamp": "2026-12-29T16:27:28Z",
+      "provider": "Local ComfyUI test",
+      "system": "Wan VAE",
+      "version": "2.1",
+      "model_id": "wan_2.1_vae.safetensors"
+    },
+    "wan-on2-23.mp4": {
+      "action": "altered",
+      "assistive": false,
+      "uid": "8f817afa-f234-4a95-8bdf-2ba76763bfec",
+      "timestamp": "2026-12-29T16:27:31Z",
+      "provider": "Local ComfyUI test",
+      "system": "Wan VAE",
+      "version": "2.1",
+      "model_id": "wan_2.1_vae.safetensors"
+    },
+    "wan-on2-28.mp4": {
+      "action": "altered",
+      "assistive": false,
+      "uid": "8f817afa-f234-4a95-8bdf-2ba76763bfec",
+      "timestamp": "2026-12-29T16:27:31Z",
+      "provider": "Local ComfyUI test",
+      "system": "Wan VAE",
+      "version": "2.1",
+      "model_id": "wan_2.1_vae.safetensors"
+    },
+    "wan-on3-23.mp4": {
+      "action": "altered",
+      "assistive": false,
+      "uid": "a077b64a-a940-4328-a885-9c4e9fc97c3d",
+      "timestamp": "2026-12-29T16:27:32Z",
+      "provider": "Local ComfyUI test",
+      "system": "Wan VAE",
+      "version": "2.1",
+      "model_id": "wan_2.1_vae.safetensors"
+    },
+    "wan-on3-28.mp4": {
+      "action": "altered",
+      "assistive": false,
+      "uid": "a077b64a-a940-4328-a885-9c4e9fc97c3d",
+      "timestamp": "2026-12-29T16:27:32Z",
+      "provider": "Local ComfyUI test",
+      "system": "Wan VAE",
+      "version": "2.1",
+      "model_id": "wan_2.1_vae.safetensors"
+    }
+  },
+  "exact": true
+}

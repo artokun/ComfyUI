@@ -1,0 +1,104 @@
+{
+  "images": {
+    "on": "cd6d4b1473d8acb9ffd389a2fc77cf0acfee9b68eed50f7463e0e4cb3a9f3fe3",
+    "off": "a471c600513ca35cf6abd3cf4c7211abf88ff4d4fd23e4aa6d00f68583fb1c0b"
+  },
+  "crops": [
+    {
+      "flag": "on",
+      "x": 0,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 1548,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 0,
+      "y": 1548,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 1548,
+      "y": 1548,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 774,
+      "y": 774,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "on",
+      "x": 417,
+      "y": 944,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 0,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 1548,
+      "y": 0,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 0,
+      "y": 1548,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 1548,
+      "y": 1548,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 774,
+      "y": 774,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    },
+    {
+      "flag": "off",
+      "x": 417,
+      "y": 944,
+      "side": 500,
+      "jpeg_quality": null,
+      "match": true
+    }
+  ]
+}
