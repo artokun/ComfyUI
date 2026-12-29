@@ -1,0 +1,23 @@
+[
+  {
+    "repo": "Comfy-Org/Krea-2",
+    "revision": "588feaf955b08b9ac4723eeb751752ab045dba71",
+    "file": "diffusion_models/krea2_turbo_int8_convrot.safetensors",
+    "size": 13492686496,
+    "sha256": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1"
+  },
+  {
+    "repo": "Comfy-Org/Krea-2",
+    "revision": "588feaf955b08b9ac4723eeb751752ab045dba71",
+    "file": "text_encoders/qwen3vl_4b_int8_convrot.safetensors",
+    "size": 4858559240,
+    "sha256": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c"
+  },
+  {
+    "repo": "Comfy-Org/Krea-2",
+    "revision": "588feaf955b08b9ac4723eeb751752ab045dba71",
+    "file": "vae/qwen_image_vae.safetensors",
+    "size": 253806246,
+    "sha256": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f"
+  }
+]

@@ -1,0 +1,523 @@
+{
+  "versions": {
+    "python": "3.12.11",
+    "Pillow": "13.0.0",
+    "numpy": "2.6.0",
+    "jpeg": "6.2",
+    "webp": "1.6.0"
+  },
+  "size_order_px": [
+    704,
+    1000,
+    1416
+  ],
+  "legend": {
+    "E": "exact full claim",
+    "M": "missing",
+    "W": "wrong",
+    "N": "negative remained null",
+    "F": "non-null negative"
+  },
+  "controls": "Original on claims present and equal across modes. All original off claims null.",
+  "grain": "Monochrome Gaussian, sigma in 8-bit levels, PCG64 seed 20261229 + input width.",
+  "mixed_export": "Saturation 1.15, contrast 1.1, unsharp (1, 80, 2), JPEG 4:2:0 quality 85.",
+  "counts_excluding_originals": {
+    "default": {
+      "E": 73,
+      "M": 29,
+      "W": 0,
+      "N": 102,
+      "F": 0
+    },
+    "recover": {
+      "E": 84,
+      "M": 18,
+      "W": 0,
+      "N": 102,
+      "F": 0
+    }
+  },
+  "counts_by_size": {
+    "704": {
+      "default": {
+        "E": 20,
+        "M": 14,
+        "W": 0,
+        "N": 34,
+        "F": 0
+      },
+      "recover": {
+        "E": 26,
+        "M": 8,
+        "W": 0,
+        "N": 34,
+        "F": 0
+      }
+    },
+    "1000": {
+      "default": {
+        "E": 26,
+        "M": 8,
+        "W": 0,
+        "N": 34,
+        "F": 0
+      },
+      "recover": {
+        "E": 29,
+        "M": 5,
+        "W": 0,
+        "N": 34,
+        "F": 0
+      }
+    },
+    "1416": {
+      "default": {
+        "E": 27,
+        "M": 7,
+        "W": 0,
+        "N": 34,
+        "F": 0
+      },
+      "recover": {
+        "E": 29,
+        "M": 5,
+        "W": 0,
+        "N": 34,
+        "F": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "edit": "PNG re-export",
+      "value": null,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Mono grain sigma",
+      "value": 1,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Mono grain sigma",
+      "value": 3,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Mono grain sigma",
+      "value": 6,
+      "default": {
+        "on": "MME",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "MEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Mono grain sigma",
+      "value": 12,
+      "default": {
+        "on": "MMM",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "MMM",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Mono grain sigma",
+      "value": 24,
+      "default": {
+        "on": "MMM",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "MMM",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Saturation factor",
+      "value": 0,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Saturation factor",
+      "value": 0.6,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Saturation factor",
+      "value": 1.3,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Saturation factor",
+      "value": 2,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Warm RGB gains",
+      "value": [
+        1.06,
+        1,
+        0.92
+      ],
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Cool RGB gains",
+      "value": [
+        0.91,
+        1,
+        1.08
+      ],
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Duotone",
+      "value": [
+        "#152943",
+        "#ffdfa2"
+      ],
+      "default": {
+        "on": "MEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Autocontrast cutoff %",
+      "value": 1,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Brightness factor",
+      "value": 1.15,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Contrast factor",
+      "value": 1.25,
+      "default": {
+        "on": "MEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Power curve exponent",
+      "value": 0.8,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Unsharp mask (radius, %, threshold)",
+      "value": [
+        1,
+        80,
+        2
+      ],
+      "default": {
+        "on": "MEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Unsharp mask (radius, %, threshold)",
+      "value": [
+        1.5,
+        150,
+        3
+      ],
+      "default": {
+        "on": "MEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "MEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Unsharp mask (radius, %, threshold)",
+      "value": [
+        2,
+        200,
+        0
+      ],
+      "default": {
+        "on": "MEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "MEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Gaussian blur radius",
+      "value": 0.5,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Gaussian blur radius",
+      "value": 1,
+      "default": {
+        "on": "MMM",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Gaussian blur radius",
+      "value": 2,
+      "default": {
+        "on": "MMM",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "MMM",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Lanczos down then up %",
+      "value": 90,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Lanczos down then up %",
+      "value": 75,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Lanczos down then up %",
+      "value": 50,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Lanczos down then up %",
+      "value": 25,
+      "default": {
+        "on": "MMM",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "MMM",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Lanczos down only %",
+      "value": 75,
+      "default": {
+        "on": "MMM",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Center crop retained %, restored",
+      "value": 95,
+      "default": {
+        "on": "MMM",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "MMM",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "JPEG 4:2:0 quality",
+      "value": 95,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "JPEG 4:2:0 quality",
+      "value": 85,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "JPEG 4:2:0 quality",
+      "value": 75,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "WebP quality",
+      "value": 90,
+      "default": {
+        "on": "EEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    },
+    {
+      "edit": "Mixed export",
+      "value": null,
+      "default": {
+        "on": "MEE",
+        "off": "NNN"
+      },
+      "recover": {
+        "on": "EEE",
+        "off": "NNN"
+      }
+    }
+  ]
+}

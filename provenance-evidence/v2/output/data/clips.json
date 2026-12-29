@@ -1,0 +1,518 @@
+{
+  "commit": "861d43a44805b71976435b56bf07032a16b11641",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.14.1+cu130",
+  "pyav": "19.1.0",
+  "sources": {
+    "wan": {
+      "latent_sha256": "217f4e692d892f77aabca5e01c3231ba7872ebd8436e130d3789dd57e920ac08",
+      "shape": [
+        17,
+        400,
+        704,
+        3
+      ],
+      "source_rgb_sha256": "85dbc60aab86b216fca2538fbc929e21c53f0b2a0d601a2362a17f917c8bdcc7",
+      "trials": [
+        {
+          "file": "wan-off-18.mp4",
+          "crf": 18,
+          "bytes": 158520,
+          "sha256": "05ac8b6a940c520e32bae4ee3f1626c3523dd90a77c118e61c5e472e6fdef069",
+          "record": null,
+          "exact": true,
+          "frame_exact": 17,
+          "frame_records": 0,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "wan-off-23.mp4",
+          "crf": 23,
+          "bytes": 47321,
+          "sha256": "bcde80ab10b0e5cfa404ea42c9c0ea4a5481be840062c3ead54c8c8f024094a6",
+          "record": null,
+          "exact": true,
+          "frame_exact": 17,
+          "frame_records": 0,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "wan-off-28.mp4",
+          "crf": 28,
+          "bytes": 23641,
+          "sha256": "88cd7bc07fd4ffdb796481e0a0515e3a5373ce6541436cb5e8b5b5e632797dd9",
+          "record": null,
+          "exact": true,
+          "frame_exact": 17,
+          "frame_records": 0,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "wan-on1-0.mp4",
+          "crf": 0,
+          "bytes": 2459710,
+          "sha256": "a6c3d7485b3d8fd3cd1cf01c2b79a7ecf3337c02da4463cd9037a7ad7d99895a",
+          "record": {
+            "action": "altered",
+            "assistive": false,
+            "uid": "42b8153e-0533-41e2-8f7e-c4fd8a8e4847",
+            "timestamp": "2026-12-29T16:27:28Z",
+            "provider": "Local ComfyUI test",
+            "system": "Wan VAE",
+            "version": "2.1",
+            "model_id": "wan_2.1_vae.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 1,
+          "frame_records": 1,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "wan-on1-18.mp4",
+          "crf": 18,
+          "bytes": 246383,
+          "sha256": "6a8c0a3a4c692eae108a14109758947fd6f8c21caba0de46705a22f64a0cd363",
+          "record": {
+            "action": "altered",
+            "assistive": false,
+            "uid": "42b8153e-0533-41e2-8f7e-c4fd8a8e4847",
+            "timestamp": "2026-12-29T16:27:28Z",
+            "provider": "Local ComfyUI test",
+            "system": "Wan VAE",
+            "version": "2.1",
+            "model_id": "wan_2.1_vae.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 0,
+          "frame_records": 0,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "wan-on1-23.mp4",
+          "crf": 23,
+          "bytes": 119362,
+          "sha256": "220e4a6109a7a1619a626056b60f54f67298fe5216207cebee5edc4d585d66d8",
+          "record": {
+            "action": "altered",
+            "assistive": false,
+            "uid": "42b8153e-0533-41e2-8f7e-c4fd8a8e4847",
+            "timestamp": "2026-12-29T16:27:28Z",
+            "provider": "Local ComfyUI test",
+            "system": "Wan VAE",
+            "version": "2.1",
+            "model_id": "wan_2.1_vae.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 0,
+          "frame_records": 0,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "wan-on1-28.mp4",
+          "crf": 28,
+          "bytes": 65796,
+          "sha256": "a4a23f881363b4db609ea0b227397f0282e50aa5ba4624de41ba971740db0987",
+          "record": {
+            "action": "altered",
+            "assistive": false,
+            "uid": "42b8153e-0533-41e2-8f7e-c4fd8a8e4847",
+            "timestamp": "2026-12-29T16:27:28Z",
+            "provider": "Local ComfyUI test",
+            "system": "Wan VAE",
+            "version": "2.1",
+            "model_id": "wan_2.1_vae.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 0,
+          "frame_records": 0,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "wan-on2-23.mp4",
+          "crf": 23,
+          "bytes": 117979,
+          "sha256": "cd2c7af65d39a57418134005bf9dc905b15617cbf85109f91518dd5dfaf87fe6",
+          "record": {
+            "action": "altered",
+            "assistive": false,
+            "uid": "8f817afa-f234-4a95-8bdf-2ba76763bfec",
+            "timestamp": "2026-12-29T16:27:31Z",
+            "provider": "Local ComfyUI test",
+            "system": "Wan VAE",
+            "version": "2.1",
+            "model_id": "wan_2.1_vae.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 0,
+          "frame_records": 0,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "wan-on2-28.mp4",
+          "crf": 28,
+          "bytes": 65271,
+          "sha256": "67cf0ee8cf6cfe34e8a1324a0cb656cbce8ade705016c4e181746154a3d2c6fe",
+          "record": {
+            "action": "altered",
+            "assistive": false,
+            "uid": "8f817afa-f234-4a95-8bdf-2ba76763bfec",
+            "timestamp": "2026-12-29T16:27:31Z",
+            "provider": "Local ComfyUI test",
+            "system": "Wan VAE",
+            "version": "2.1",
+            "model_id": "wan_2.1_vae.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 0,
+          "frame_records": 0,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "wan-on3-23.mp4",
+          "crf": 23,
+          "bytes": 119463,
+          "sha256": "5c1838b133ac691904f41bfd6ffb921110d2cb0931bbc7733e1d4330160669b7",
+          "record": {
+            "action": "altered",
+            "assistive": false,
+            "uid": "a077b64a-a940-4328-a885-9c4e9fc97c3d",
+            "timestamp": "2026-12-29T16:27:32Z",
+            "provider": "Local ComfyUI test",
+            "system": "Wan VAE",
+            "version": "2.1",
+            "model_id": "wan_2.1_vae.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 0,
+          "frame_records": 0,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "wan-on3-28.mp4",
+          "crf": 28,
+          "bytes": 66019,
+          "sha256": "aba53865f5ece1c1f0e7b5b5a33cb3b6b9494ca5f60b6e5f97e6159fcf5a196e",
+          "record": {
+            "action": "altered",
+            "assistive": false,
+            "uid": "a077b64a-a940-4328-a885-9c4e9fc97c3d",
+            "timestamp": "2026-12-29T16:27:32Z",
+            "provider": "Local ComfyUI test",
+            "system": "Wan VAE",
+            "version": "2.1",
+            "model_id": "wan_2.1_vae.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 0,
+          "frame_records": 0,
+          "incorrect_frames": 0
+        }
+      ],
+      "marks": [
+        {
+          "id": "42b8153e-0533-41e2-8f7e-c4fd8a8e4847",
+          "record": {
+            "action": "altered",
+            "assistive": false,
+            "uid": "42b8153e-0533-41e2-8f7e-c4fd8a8e4847",
+            "timestamp": "2026-12-29T16:27:28Z",
+            "provider": "Local ComfyUI test",
+            "system": "Wan VAE",
+            "version": "2.1",
+            "model_id": "wan_2.1_vae.safetensors"
+          },
+          "psnr_db": 38.22463130871871,
+          "max_change": 9,
+          "auto_vae": true
+        },
+        {
+          "id": "8f817afa-f234-4a95-8bdf-2ba76763bfec",
+          "record": {
+            "action": "altered",
+            "assistive": false,
+            "uid": "8f817afa-f234-4a95-8bdf-2ba76763bfec",
+            "timestamp": "2026-12-29T16:27:31Z",
+            "provider": "Local ComfyUI test",
+            "system": "Wan VAE",
+            "version": "2.1",
+            "model_id": "wan_2.1_vae.safetensors"
+          },
+          "psnr_db": 38.31940387579058,
+          "max_change": 9,
+          "auto_vae": false
+        },
+        {
+          "id": "a077b64a-a940-4328-a885-9c4e9fc97c3d",
+          "record": {
+            "action": "altered",
+            "assistive": false,
+            "uid": "a077b64a-a940-4328-a885-9c4e9fc97c3d",
+            "timestamp": "2026-12-29T16:27:32Z",
+            "provider": "Local ComfyUI test",
+            "system": "Wan VAE",
+            "version": "2.1",
+            "model_id": "wan_2.1_vae.safetensors"
+          },
+          "psnr_db": 38.30069480198532,
+          "max_change": 9,
+          "auto_vae": false
+        }
+      ]
+    },
+    "pan": {
+      "latent_sha256": "3f1c10d6815fdd688d9ab57d39042e2c8fd5f692c5c57ba42aa6b2cbdf02f058",
+      "shape": [
+        24,
+        576,
+        1024,
+        3
+      ],
+      "source_rgb_sha256": "060a722de1c68785be3e62bc353c62e7fb3ec5ab968d8fd7d23efcfe631c1df6",
+      "trials": [
+        {
+          "file": "pan-off-18.mp4",
+          "crf": 18,
+          "bytes": 465667,
+          "sha256": "f9c35810d520d1c12f1890c6bf33da843be156ddbe18a0e67d446a4fe4f85a17",
+          "record": null,
+          "exact": true,
+          "frame_exact": 24,
+          "frame_records": 0,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "pan-off-23.mp4",
+          "crf": 23,
+          "bytes": 255040,
+          "sha256": "cab190e15112817757458e1347e980476b0e5a443db189094bee9eeb5f444963",
+          "record": null,
+          "exact": true,
+          "frame_exact": 24,
+          "frame_records": 0,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "pan-off-28.mp4",
+          "crf": 28,
+          "bytes": 123456,
+          "sha256": "8ff9785770e030d542d30c77c55937cf8236529cc04474e66ddc6fc69ce0d493",
+          "record": null,
+          "exact": true,
+          "frame_exact": 24,
+          "frame_records": 0,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "pan-on1-0.mp4",
+          "crf": 0,
+          "bytes": 4856972,
+          "sha256": "fa49938e9b1e34cb8f4c6689dd5fb297a4dd8d84217724b9a4b28d4e94d11ffe",
+          "record": {
+            "action": "created",
+            "assistive": false,
+            "uid": "c256555e-6f9d-4ffc-abee-f1cb40c2f649",
+            "timestamp": "2026-12-29T16:27:39Z",
+            "provider": "Local ComfyUI test",
+            "system": "Stable Diffusion",
+            "version": "1.5",
+            "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 24,
+          "frame_records": 24,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "pan-on1-18.mp4",
+          "crf": 18,
+          "bytes": 607916,
+          "sha256": "ccb87a425fd37180d7eeb17b67c139fcddbf53dd1f0ecd84f3f9375c19b0171b",
+          "record": {
+            "action": "created",
+            "assistive": false,
+            "uid": "c256555e-6f9d-4ffc-abee-f1cb40c2f649",
+            "timestamp": "2026-12-29T16:27:39Z",
+            "provider": "Local ComfyUI test",
+            "system": "Stable Diffusion",
+            "version": "1.5",
+            "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 24,
+          "frame_records": 24,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "pan-on1-23.mp4",
+          "crf": 23,
+          "bytes": 370433,
+          "sha256": "b0d9763ce6da5095144ca5a65da6580445080ede6b3ad5b67108dfab8789352b",
+          "record": {
+            "action": "created",
+            "assistive": false,
+            "uid": "c256555e-6f9d-4ffc-abee-f1cb40c2f649",
+            "timestamp": "2026-12-29T16:27:39Z",
+            "provider": "Local ComfyUI test",
+            "system": "Stable Diffusion",
+            "version": "1.5",
+            "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 24,
+          "frame_records": 24,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "pan-on1-28.mp4",
+          "crf": 28,
+          "bytes": 202792,
+          "sha256": "cc89f79ad9d4606acd824c10ae633f452e8fce051fd88199926366a8811e3af4",
+          "record": {
+            "action": "created",
+            "assistive": false,
+            "uid": "c256555e-6f9d-4ffc-abee-f1cb40c2f649",
+            "timestamp": "2026-12-29T16:27:39Z",
+            "provider": "Local ComfyUI test",
+            "system": "Stable Diffusion",
+            "version": "1.5",
+            "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 6,
+          "frame_records": 6,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "pan-on2-23.mp4",
+          "crf": 23,
+          "bytes": 369331,
+          "sha256": "d5e93d5e9aff364a730d1834c9930e119946bca2ca0d2d3306e70b1f9e7fdec3",
+          "record": {
+            "action": "created",
+            "assistive": false,
+            "uid": "ad18e387-ca63-4bb0-acf6-080f3e2dfe0a",
+            "timestamp": "2026-12-29T16:27:42Z",
+            "provider": "Local ComfyUI test",
+            "system": "Stable Diffusion",
+            "version": "1.5",
+            "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 24,
+          "frame_records": 24,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "pan-on2-28.mp4",
+          "crf": 28,
+          "bytes": 202372,
+          "sha256": "0bfe1a8e865d332dfb88dd37febdcdfc4711347d0fdb63ef6525ee55b2ecb021",
+          "record": {
+            "action": "created",
+            "assistive": false,
+            "uid": "ad18e387-ca63-4bb0-acf6-080f3e2dfe0a",
+            "timestamp": "2026-12-29T16:27:42Z",
+            "provider": "Local ComfyUI test",
+            "system": "Stable Diffusion",
+            "version": "1.5",
+            "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 6,
+          "frame_records": 6,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "pan-on3-23.mp4",
+          "crf": 23,
+          "bytes": 370820,
+          "sha256": "6ea36871efd0f8a6f232f09a327da84c624c3d19dd6b1eaedc813db9eb09f7c5",
+          "record": {
+            "action": "created",
+            "assistive": false,
+            "uid": "e19f5737-1440-4348-b436-c222948f38bd",
+            "timestamp": "2026-12-29T16:27:45Z",
+            "provider": "Local ComfyUI test",
+            "system": "Stable Diffusion",
+            "version": "1.5",
+            "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 24,
+          "frame_records": 24,
+          "incorrect_frames": 0
+        },
+        {
+          "file": "pan-on3-28.mp4",
+          "crf": 28,
+          "bytes": 203474,
+          "sha256": "e9f297866c5a94e31de08a6510883baa54413d69a1935257e321a3a30528a451",
+          "record": {
+            "action": "created",
+            "assistive": false,
+            "uid": "e19f5737-1440-4348-b436-c222948f38bd",
+            "timestamp": "2026-12-29T16:27:45Z",
+            "provider": "Local ComfyUI test",
+            "system": "Stable Diffusion",
+            "version": "1.5",
+            "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+          },
+          "exact": true,
+          "frame_exact": 6,
+          "frame_records": 6,
+          "incorrect_frames": 0
+        }
+      ],
+      "marks": [
+        {
+          "id": "c256555e-6f9d-4ffc-abee-f1cb40c2f649",
+          "record": {
+            "action": "created",
+            "assistive": false,
+            "uid": "c256555e-6f9d-4ffc-abee-f1cb40c2f649",
+            "timestamp": "2026-12-29T16:27:39Z",
+            "provider": "Local ComfyUI test",
+            "system": "Stable Diffusion",
+            "version": "1.5",
+            "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+          },
+          "psnr_db": 37.207582213432936,
+          "max_change": 10,
+          "auto_vae": false
+        },
+        {
+          "id": "ad18e387-ca63-4bb0-acf6-080f3e2dfe0a",
+          "record": {
+            "action": "created",
+            "assistive": false,
+            "uid": "ad18e387-ca63-4bb0-acf6-080f3e2dfe0a",
+            "timestamp": "2026-12-29T16:27:42Z",
+            "provider": "Local ComfyUI test",
+            "system": "Stable Diffusion",
+            "version": "1.5",
+            "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+          },
+          "psnr_db": 37.24470199160401,
+          "max_change": 10,
+          "auto_vae": false
+        },
+        {
+          "id": "e19f5737-1440-4348-b436-c222948f38bd",
+          "record": {
+            "action": "created",
+            "assistive": false,
+            "uid": "e19f5737-1440-4348-b436-c222948f38bd",
+            "timestamp": "2026-12-29T16:27:45Z",
+            "provider": "Local ComfyUI test",
+            "system": "Stable Diffusion",
+            "version": "1.5",
+            "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+          },
+          "psnr_db": 37.19110841063881,
+          "max_change": 10,
+          "auto_vae": false
+        }
+      ]
+    }
+  }
+}

@@ -1,5 +1,9 @@
 # ComfyUI decoder provenance experiments
 
+See the [texture-aware and video study](v2/) for the current implementation, comparisons, scripts and results. The material below describes the original per-frame experiment. Use its pinned revision for its reader tests.
+
+## Original study
+
 This branch holds the test files for the [backend proposal](https://github.com/artokun/ComfyUI/tree/6c22754a4c380a6cb99f9136d3c3ad9268c4dc04). Use a separate checkout of that code for execution. The evidence branch contains the unmodified ComfyUI v0.50.0 base and these artifacts.
 
 [Compliance gap report](output/pdf/compliance-report.pdf) · [Technical whitepaper](output/pdf/technical-whitepaper.pdf) · [Full-resolution comparison](output/pdf/comparison.pdf) · [Upscaler source review](output/data/upscaler-audit.md)

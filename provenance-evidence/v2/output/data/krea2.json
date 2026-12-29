@@ -1,0 +1,88 @@
+{
+  "model": "krea2",
+  "size": 1024,
+  "record": {
+    "action": "created",
+    "assistive": false,
+    "uid": "37be2f96-0ac7-4cb5-96e1-d66c2c4b66d0",
+    "timestamp": "2026-12-29T16:29:15Z",
+    "provider": "Krea",
+    "system": "Krea",
+    "version": "2 Turbo",
+    "model_id": "krea2_turbo_int8_convrot.safetensors"
+  },
+  "crops": [
+    {
+      "side": 500,
+      "x": 0,
+      "y": 0,
+      "exact": true,
+      "control_clear": true
+    },
+    {
+      "side": 500,
+      "x": 524,
+      "y": 0,
+      "exact": true,
+      "control_clear": true
+    },
+    {
+      "side": 500,
+      "x": 0,
+      "y": 524,
+      "exact": true,
+      "control_clear": true
+    },
+    {
+      "side": 500,
+      "x": 524,
+      "y": 524,
+      "exact": true,
+      "control_clear": true
+    },
+    {
+      "side": 500,
+      "x": 262,
+      "y": 262,
+      "exact": true,
+      "control_clear": true
+    },
+    {
+      "side": 500,
+      "x": 141,
+      "y": 319,
+      "exact": true,
+      "control_clear": true
+    }
+  ],
+  "sky_box": [
+    16,
+    16,
+    208,
+    208
+  ],
+  "v1": {
+    "mse": 2.339145024617513,
+    "psnr_db": 44.44023212406926,
+    "sky_mse": 2.5885416666666665,
+    "sky_psnr_db": 44.00025200838128,
+    "sky_unchanged_fraction": 0.4809027777777778,
+    "sky_max_channel_delta": 3,
+    "sky_luma_rms": 1.6088945480256518,
+    "stripe8_vertical_rms": 1.6047704092063046,
+    "stripe8_horizontal_rms": 0.0,
+    "stripe8_vertical_energy_fraction": 0.9948798968264
+  },
+  "v2": {
+    "mse": 1.0595258076985676,
+    "psnr_db": 47.879688212419794,
+    "sky_mse": 0.002730758101851852,
+    "sky_psnr_db": 73.76797130037521,
+    "sky_unchanged_fraction": 0.9918077256944444,
+    "sky_max_channel_delta": 1,
+    "sky_luma_rms": 0.010318274898208519,
+    "stripe8_vertical_rms": 0.001824030537667544,
+    "stripe8_horizontal_rms": 0.001824030537667544,
+    "stripe8_vertical_energy_fraction": 0.031249999999999997
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "common_args": [
+    "-map",
+    "0:v:0",
+    "-map_metadata",
+    "-1",
+    "-map_chapters",
+    "-1"
+  ],
+  "edits": {
+    "remux": [
+      "-c:v",
+      "copy"
+    ],
+    "h264": [
+      "-c:v",
+      "libx264",
+      "-preset",
+      "medium",
+      "-crf",
+      "23",
+      "-pix_fmt",
+      "yuv420p"
+    ]
+  },
+  "legend": {
+    "E": "exact full claim",
+    "M": "missing",
+    "W": "wrong",
+    "N": "negative remained null",
+    "F": "non-null negative"
+  },
+  "counts": {
+    "remux": {
+      "E": 16,
+      "M": 0,
+      "W": 0,
+      "N": 6,
+      "F": 0
+    },
+    "h264": {
+      "E": 13,
+      "M": 3,
+      "W": 0,
+      "N": 6,
+      "F": 0
+    }
+  },
+  "rows": {
+    "pan-off-18.mp4": {
+      "remux": "N",
+      "h264": "N"
+    },
+    "pan-off-23.mp4": {
+      "remux": "N",
+      "h264": "N"
+    },
+    "pan-off-28.mp4": {
+      "remux": "N",
+      "h264": "N"
+    },
+    "pan-on1-0.mp4": {
+      "remux": "E",
+      "h264": "E"
+    },
+    "pan-on1-18.mp4": {
+      "remux": "E",
+      "h264": "E"
+    },
+    "pan-on1-23.mp4": {
+      "remux": "E",
+      "h264": "E"
+    },
+    "pan-on1-28.mp4": {
+      "remux": "E",
+      "h264": "E"
+    },
+    "pan-on2-23.mp4": {
+      "remux": "E",
+      "h264": "E"
+    },
+    "pan-on2-28.mp4": {
+      "remux": "E",
+      "h264": "E"
+    },
+    "pan-on3-23.mp4": {
+      "remux": "E",
+      "h264": "E"
+    },
+    "pan-on3-28.mp4": {
+      "remux": "E",
+      "h264": "E"
+    },
+    "wan-off-18.mp4": {
+      "remux": "N",
+      "h264": "N"
+    },
+    "wan-off-23.mp4": {
+      "remux": "N",
+      "h264": "N"
+    },
+    "wan-off-28.mp4": {
+      "remux": "N",
+      "h264": "N"
+    },
+    "wan-on1-0.mp4": {
+      "remux": "E",
+      "h264": "E"
+    },
+    "wan-on1-18.mp4": {
+      "remux": "E",
+      "h264": "E"
+    },
+    "wan-on1-23.mp4": {
+      "remux": "E",
+      "h264": "E"
+    },
+    "wan-on1-28.mp4": {
+      "remux": "E",
+      "h264": "M"
+    },
+    "wan-on2-23.mp4": {
+      "remux": "E",
+      "h264": "E"
+    },
+    "wan-on2-28.mp4": {
+      "remux": "E",
+      "h264": "M"
+    },
+    "wan-on3-23.mp4": {
+      "remux": "E",
+      "h264": "E"
+    },
+    "wan-on3-28.mp4": {
+      "remux": "E",
+      "h264": "M"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "scene": {
+    "label": "Krea 2 Turbo",
+    "repo": "Comfy-Org/Krea-2",
+    "type": "krea2",
+    "size": 1024,
+    "steps": 8,
+    "seed": 126959,
+    "template": "image_krea2_turbo_t2i_int8.json",
+    "prompt": "A square coastal landscape photograph from the silver-blue hour just before sunrise. The upper half of the composition is open cloudless sky with an exceptionally smooth gradient from clear deep blue at the top to muted peach and apricot light above the level ocean horizon. A small white cylindrical lighthouse with a red lantern room stands on a dark basalt headland at the left third. A single sailboat with a cream triangular sail crosses the calm inlet on the right. Fine overlapping ripples catch slivers of warm light. In the lower foreground, sharply detailed barnacles, wet slate boulders, tiny tide pools, coastal grasses and rust orange lichen. Natural colors and clean atmospheric perspective, photographed with a 45 mm lens, precise and quiet. Empty coastline, no people, no lettering, no logos or graphics."
+  },
+  "workflow_reference": "https://github.com/Comfy-Org/workflow_templates/blob/0b7d926a3ea5e40a26e930dae06813d79c572b45/templates/image_krea2_turbo_t2i_int8.json",
+  "checkpoints": [
+    {
+      "repo": "Comfy-Org/Krea-2",
+      "revision": "588feaf955b08b9ac4723eeb751752ab045dba71",
+      "file": "diffusion_models/krea2_turbo_int8_convrot.safetensors",
+      "size": 13492686496,
+      "sha256": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1"
+    },
+    {
+      "repo": "Comfy-Org/Krea-2",
+      "revision": "588feaf955b08b9ac4723eeb751752ab045dba71",
+      "file": "text_encoders/qwen3vl_4b_int8_convrot.safetensors",
+      "size": 4858559240,
+      "sha256": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c"
+    },
+    {
+      "repo": "Comfy-Org/Krea-2",
+      "revision": "588feaf955b08b9ac4723eeb751752ab045dba71",
+      "file": "vae/qwen_image_vae.safetensors",
+      "size": 253806246,
+      "sha256": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f"
+    }
+  ],
+  "params": {
+    "seed": 126959,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "denoise": 1.0
+  },
+  "embed_provenance": false,
+  "prompt_expansion": false,
+  "loras": [],
+  "negative": "ConditioningZeroOut",
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "comfyui": "0.50.0",
+  "nodes_py_sha256": "3fb623678f5f6676cf3557bdb1e2ec729bc2ac8007dfa28c6152fc23116275b9",
+  "png": "krea2-off.png",
+  "png_sha256": "cf84296b7f4b687d6910fe62673fc6feb59b010870f51180e2640d4e63912d1c",
+  "rgb_sha256": "98d601368f6d59fbfc6ccab75e13902cd848a71e89c931f63193db7d9354d863",
+  "ended_utc": "2026-12-29T16:26:41.756948+00:00",
+  "elapsed_seconds": 32.14
+}

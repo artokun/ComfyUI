@@ -1,0 +1,124 @@
+{
+  "sky_box_xyxy_exclusive": [
+    16,
+    16,
+    208,
+    208
+  ],
+  "method": {
+    "psnr_db": "10 log10(255² / mean RGB squared error) in 8-bit PNG samples. Null means exact.",
+    "sky_unchanged_fraction": "Fraction of crop pixels with zero error in all three channels.",
+    "signed_residual": "Marked minus off, projected onto encoded RGB with weights 0.299, 0.587, 0.114.",
+    "stripe8_vertical_rms": "Average the eight rows of each aligned 8x8 residual tile. For normalized horizontal DFT bin 1, report sqrt(2 * mean(abs(bin)^2)) over tiles, in 8-bit luma levels.",
+    "stripe8_horizontal_rms": "Same calculation with x and y swapped.",
+    "stripe8_vertical_energy_fraction": "Squared vertical stripe RMS divided by mean squared luma residual, null for zero total energy.",
+    "residual_display": "Grayscale, 128 + 16 times signed residual, rounded and clipped to [0,255]. No gain is applied to the RGB panels or metrics."
+  },
+  "results": [
+    {
+      "size": 704,
+      "v1": {
+        "mse": 2.239514059271694,
+        "psnr_db": 44.62926567654986,
+        "sky_mse": 2.595486111111111,
+        "sky_psnr_db": 43.98861651630674,
+        "sky_unchanged_fraction": 0.4809027777777778,
+        "sky_max_channel_delta": 3,
+        "sky_luma_rms": 1.6110512440984337,
+        "stripe8_vertical_rms": 1.6069981755761495,
+        "stripe8_horizontal_rms": 0.0,
+        "stripe8_vertical_energy_fraction": 0.9949747468305833
+      },
+      "sha256": {
+        "v1_off": "2bb00bd59b707dacb3e242f6e2023d9ddcae5a0a738f89d70c314786c57e74a9",
+        "v1_on": "99792d75fd03ba736a186fd495526488f2f6c43442de8ea614756bce07f0abee",
+        "v2_off": "2bb00bd59b707dacb3e242f6e2023d9ddcae5a0a738f89d70c314786c57e74a9",
+        "v2_on": "e09b16266b72944b6d938531bb9af3d890eff7d0c77ec9c8ebe047c6531db663"
+      },
+      "off_pixels_identical": true,
+      "off_files_identical": true,
+      "v2": {
+        "mse": 1.7099111677858128,
+        "psnr_db": 45.80106812079584,
+        "sky_mse": 0.0025589554398148147,
+        "sky_psnr_db": 74.05017637470382,
+        "sky_unchanged_fraction": 0.9923231336805556,
+        "sky_max_channel_delta": 1,
+        "sky_luma_rms": 0.009988421030748554,
+        "stripe8_vertical_rms": 0.0017657200610471568,
+        "stripe8_horizontal_rms": 0.0017657200610471568,
+        "stripe8_vertical_energy_fraction": 0.031249999999999997
+      }
+    },
+    {
+      "size": 1000,
+      "v1": {
+        "mse": 2.2184326666666667,
+        "psnr_db": 44.670341092166844,
+        "sky_mse": 2.517361111111111,
+        "sky_psnr_db": 44.121348420561475,
+        "sky_unchanged_fraction": 0.4965277777777778,
+        "sky_max_channel_delta": 3,
+        "sky_luma_rms": 1.586619397054981,
+        "stripe8_vertical_rms": 1.5826277939581794,
+        "stripe8_horizontal_rms": 0.0,
+        "stripe8_vertical_energy_fraction": 0.9949747468305832
+      },
+      "sha256": {
+        "v1_off": "b643b9abc8c2f49e6dd0ae34a7a548328831f32ba4ccec0bfd001bb800fa8bd5",
+        "v1_on": "381f4d230de1e82aeab8a176f0325569a10ad5ce51e0a5611bd83614bc5c90a9",
+        "v2_off": "b643b9abc8c2f49e6dd0ae34a7a548328831f32ba4ccec0bfd001bb800fa8bd5",
+        "v2_on": "b2032a638d874365868b99b1a02ed26f02c0c5a101e353497df520bf08be2426"
+      },
+      "off_pixels_identical": true,
+      "off_files_identical": true,
+      "v2": {
+        "mse": 1.6835203333333333,
+        "psnr_db": 45.86861994761482,
+        "sky_mse": 0.002540870949074074,
+        "sky_psnr_db": 74.08097753089592,
+        "sky_unchanged_fraction": 0.9923773871527778,
+        "sky_max_channel_delta": 1,
+        "sky_luma_rms": 0.009953063677205125,
+        "stripe8_vertical_rms": 0.0017594697049333147,
+        "stripe8_horizontal_rms": 0.0017594697049333147,
+        "stripe8_vertical_energy_fraction": 0.03125
+      }
+    },
+    {
+      "size": 1416,
+      "v1": {
+        "mse": 2.2885412344260376,
+        "psnr_db": 44.53521619012889,
+        "sky_mse": 2.5434027777777777,
+        "sky_psnr_db": 44.07665219600994,
+        "sky_unchanged_fraction": 0.4913194444444444,
+        "sky_max_channel_delta": 3,
+        "sky_luma_rms": 1.5948049340837198,
+        "stripe8_vertical_rms": 1.5907927378849978,
+        "stripe8_horizontal_rms": 0.0,
+        "stripe8_vertical_energy_fraction": 0.9949747468305835
+      },
+      "sha256": {
+        "v1_off": "01dd1b950e5122c9f3c629e208ea545607c0a5fb41812835f61eae44523dd6d4",
+        "v1_on": "222398b2a08d606677d2e46a6edad2a9928a59200677d39eab32079406dbe8d5",
+        "v2_off": "01dd1b950e5122c9f3c629e208ea545607c0a5fb41812835f61eae44523dd6d4",
+        "v2_on": "61acc60727e98efae83c3d6e4a6d0059817adb1e49f4ae08fd917f75872fd6eb"
+      },
+      "off_pixels_identical": true,
+      "off_files_identical": true,
+      "v2": {
+        "mse": 1.7326914227499548,
+        "psnr_db": 45.7435913533203,
+        "sky_mse": 0.002586082175925926,
+        "sky_psnr_db": 74.0043803986563,
+        "sky_unchanged_fraction": 0.9922417534722222,
+        "sky_max_channel_delta": 1,
+        "sky_luma_rms": 0.01004122362438961,
+        "stripe8_vertical_rms": 0.001775054329054114,
+        "stripe8_horizontal_rms": 0.001775054329054114,
+        "stripe8_vertical_energy_fraction": 0.03125
+      }
+    }
+  ]
+}

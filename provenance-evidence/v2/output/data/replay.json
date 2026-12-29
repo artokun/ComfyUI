@@ -1,0 +1,299 @@
+[
+  {
+    "size": 704,
+    "record": {
+      "action": "created",
+      "assistive": false,
+      "uid": "3fba4fc2-7757-42cc-9dac-c37997d288db",
+      "timestamp": "2026-12-29T15:21:37Z",
+      "provider": "Local ComfyUI test",
+      "system": "Stable Diffusion",
+      "version": "1.5",
+      "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+    },
+    "crops": [
+      {
+        "x": 0,
+        "y": 0,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 204,
+        "y": 0,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 102,
+        "y": 102,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 0,
+        "y": 204,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 204,
+        "y": 204,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 55,
+        "y": 124,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "record": {
+      "action": "created",
+      "assistive": false,
+      "uid": "65683765-6b50-4942-b5db-32185fec6a61",
+      "timestamp": "2026-12-29T15:21:46Z",
+      "provider": "Local ComfyUI test",
+      "system": "Stable Diffusion",
+      "version": "1.5",
+      "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+    },
+    "crops": [
+      {
+        "x": 0,
+        "y": 0,
+        "side": 704,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 296,
+        "y": 0,
+        "side": 704,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 148,
+        "y": 148,
+        "side": 704,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 0,
+        "y": 296,
+        "side": 704,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 296,
+        "y": 296,
+        "side": 704,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 79,
+        "y": 180,
+        "side": 704,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 500,
+        "y": 0,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 250,
+        "y": 250,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 0,
+        "y": 500,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 500,
+        "y": 500,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 135,
+        "y": 305,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      }
+    ]
+  },
+  {
+    "size": 1416,
+    "record": {
+      "action": "created",
+      "assistive": false,
+      "uid": "eeed05f6-a750-456c-ba93-7632dd5334f5",
+      "timestamp": "2026-12-29T15:22:07Z",
+      "provider": "Local ComfyUI test",
+      "system": "Stable Diffusion",
+      "version": "1.5",
+      "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+    },
+    "crops": [
+      {
+        "x": 0,
+        "y": 0,
+        "side": 1000,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 416,
+        "y": 0,
+        "side": 1000,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 208,
+        "y": 208,
+        "side": 1000,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 0,
+        "y": 416,
+        "side": 1000,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 416,
+        "y": 416,
+        "side": 1000,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 112,
+        "y": 253,
+        "side": 1000,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "side": 704,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 712,
+        "y": 0,
+        "side": 704,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 356,
+        "y": 356,
+        "side": 704,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 0,
+        "y": 712,
+        "side": 704,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 712,
+        "y": 712,
+        "side": 704,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 192,
+        "y": 434,
+        "side": 704,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 916,
+        "y": 0,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 458,
+        "y": 458,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 0,
+        "y": 916,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 916,
+        "y": 916,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      },
+      {
+        "x": 247,
+        "y": 558,
+        "side": 500,
+        "exact": true,
+        "control_clear": true
+      }
+    ]
+  }
+]
