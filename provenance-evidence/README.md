@@ -15,6 +15,12 @@ Use the [unmarked](output/images/1000-off.png) and [marked](output/images/1000-o
 - [Pan](output/data/video.json) and [Wan 2.1 VAE](output/data/wan-video.json) tests compare the entire record per frame against the same frame after H.264 export. In off trials the expected value is null. The Wan test re-encodes 17 frames of the generated pan. Neither clip is a text-to-video sample. [All ten MP4s](output/video) are included.
 - Two actual PromptExecutor runs each for [bicubic](output/data/export.json) and [Remacri 4×](output/data/upscale.json) use the 1000² latent at [the PNG check revision](https://github.com/artokun/ComfyUI/commit/6c22754a4c380a6cb99f9136d3c3ad9268c4dc04). After area reduction to 250² and restoration to 1000², the pixel reader found no claim. Save Image and Preview Image then produced identical restored RGB pixels with the original claim. Prompt metadata was disabled. The off branches stayed unmarked. This test does not isolate Remacri from the preceding reduction.
 
+## Additional checks at the PNG check revision
+
+The [server workflow](output/loopback/prompt.json) runs a single sampler with two decoder branches, an omitted toggle and an explicit opt-out. A local ComfyUI server with custom nodes disabled ran this workflow from scratch on the RTX 4090. Its [unmarked control](output/loopback/off_00001_.png) exactly matched the 704² benchmark file. The [marked output](output/loopback/on_00001_.png) returned the same [record](output/loopback/results.json) as the graph and measured 44.66 dB. Every fresh mark uses a different UUID and timestamp.
+
+The [SeedVR2 postprocessing test](output/seedvr-post.json) isolated the stock postprocessor on CPU. It used the six SD 1.5 PNGs and a resized copy of the 704² control for color reference. All 12 marked combinations of size and method (none, Lab, AdaIN, wavelet) returned the exact source claim. The 12 corresponding unmarked outputs stayed clear. This tests color transfer on related images without running a SeedVR2 diffusion model.
+
 ## Reproduction
 
 Start in a checkout of the PR code with its Python requirements installed. Set PYTHONPATH to that checkout. The commands below use POSIX shell syntax and an absolute path to this evidence folder. On Windows, set the same variables in PowerShell with the ComfyUI virtual environment active.
@@ -24,9 +30,10 @@ export PYTHONPATH="$PWD"
 export EVIDENCE=/path/to/provenance-evidence
 python "$EVIDENCE/scripts/verify.py"
 python "$EVIDENCE/blind/evaluate.py"
+python "$EVIDENCE/scripts/seedvr_post.py"
 ```
 
-The two commands need no checkpoint. The first verifies the supplied image pairs, latent hashes, PSNR, crops, export records and all video frame reads. The second compares the paired edit matrix against the blind results. Run without Python's optimization flag so the assertions execute.
+These three checks need no checkpoint. The first verifies the supplied image pairs, latent hashes, PSNR, crops, export records and all video frame reads. The second compares the paired edit matrix against the blind results. The third replays color transfer on CPU. Run without Python's optimization flag so the assertions execute.
 
 For a new CUDA run, use an empty scripts/samples directory. Configure the usual ComfyUI model directories or set CHECKPOINT_DIR, VAE_DIR and UPSCALE_DIR. The test used these local weights, which are not distributed here.
 
@@ -44,6 +51,8 @@ python "$EVIDENCE/scripts/wan_video.py"
 python "$EVIDENCE/scripts/export_check.py"
 UPSCALE_MODEL=4x_foolhardy_Remacri.pth python "$EVIDENCE/scripts/export_check.py"
 ```
+
+For the server test, set CHECKPOINT_DIR to the directory holding the SD checkpoint and run `python "$EVIDENCE/scripts/loopback.py"` after generate.py from the ComfyUI root. This starts a separate loopback server on a free port, saves the API prompt and outputs under scripts/loopback, then shuts the test server down.
 
 To reuse the exact measured latents, replace the generate.py command with `cp -R "$EVIDENCE/output/latents" "$EVIDENCE/scripts/samples"` when the destination is absent. Results go to scripts/samples. Fresh UUIDs and UTC timestamps change the marks. Expect differences in timings, compressed files and recovery counts. To match the original test environment see the [benchmark](output/data/benchmark.json) and [blind reader versions](blind/results.json). The Windows process logged a ModelPatcher cleanup warning about ON_UNLOAD_RAM at interpreter shutdown after the measurements were saved. The saved pairs and frame results were separately verified on macOS.
 

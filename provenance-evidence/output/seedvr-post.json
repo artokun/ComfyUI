@@ -1,0 +1,173 @@
+{
+  "scope": "SeedVR2PostProcessing only. SD1.5 image pairs with a Lanczos resized 704-off reference. CPU.",
+  "trials": [
+    {
+      "size": 704,
+      "arm": "on",
+      "method": "none",
+      "matched": true,
+      "detected": true
+    },
+    {
+      "size": 704,
+      "arm": "on",
+      "method": "lab",
+      "matched": true,
+      "detected": true
+    },
+    {
+      "size": 704,
+      "arm": "on",
+      "method": "adain",
+      "matched": true,
+      "detected": true
+    },
+    {
+      "size": 704,
+      "arm": "on",
+      "method": "wavelet",
+      "matched": true,
+      "detected": true
+    },
+    {
+      "size": 704,
+      "arm": "off",
+      "method": "none",
+      "matched": true,
+      "detected": false
+    },
+    {
+      "size": 704,
+      "arm": "off",
+      "method": "lab",
+      "matched": true,
+      "detected": false
+    },
+    {
+      "size": 704,
+      "arm": "off",
+      "method": "adain",
+      "matched": true,
+      "detected": false
+    },
+    {
+      "size": 704,
+      "arm": "off",
+      "method": "wavelet",
+      "matched": true,
+      "detected": false
+    },
+    {
+      "size": 1000,
+      "arm": "on",
+      "method": "none",
+      "matched": true,
+      "detected": true
+    },
+    {
+      "size": 1000,
+      "arm": "on",
+      "method": "lab",
+      "matched": true,
+      "detected": true
+    },
+    {
+      "size": 1000,
+      "arm": "on",
+      "method": "adain",
+      "matched": true,
+      "detected": true
+    },
+    {
+      "size": 1000,
+      "arm": "on",
+      "method": "wavelet",
+      "matched": true,
+      "detected": true
+    },
+    {
+      "size": 1000,
+      "arm": "off",
+      "method": "none",
+      "matched": true,
+      "detected": false
+    },
+    {
+      "size": 1000,
+      "arm": "off",
+      "method": "lab",
+      "matched": true,
+      "detected": false
+    },
+    {
+      "size": 1000,
+      "arm": "off",
+      "method": "adain",
+      "matched": true,
+      "detected": false
+    },
+    {
+      "size": 1000,
+      "arm": "off",
+      "method": "wavelet",
+      "matched": true,
+      "detected": false
+    },
+    {
+      "size": 1416,
+      "arm": "on",
+      "method": "none",
+      "matched": true,
+      "detected": true
+    },
+    {
+      "size": 1416,
+      "arm": "on",
+      "method": "lab",
+      "matched": true,
+      "detected": true
+    },
+    {
+      "size": 1416,
+      "arm": "on",
+      "method": "adain",
+      "matched": true,
+      "detected": true
+    },
+    {
+      "size": 1416,
+      "arm": "on",
+      "method": "wavelet",
+      "matched": true,
+      "detected": true
+    },
+    {
+      "size": 1416,
+      "arm": "off",
+      "method": "none",
+      "matched": true,
+      "detected": false
+    },
+    {
+      "size": 1416,
+      "arm": "off",
+      "method": "lab",
+      "matched": true,
+      "detected": false
+    },
+    {
+      "size": 1416,
+      "arm": "off",
+      "method": "adain",
+      "matched": true,
+      "detected": false
+    },
+    {
+      "size": 1416,
+      "arm": "off",
+      "method": "wavelet",
+      "matched": true,
+      "detected": false
+    }
+  ]
+}

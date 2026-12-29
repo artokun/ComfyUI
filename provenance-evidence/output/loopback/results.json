@@ -1,0 +1,15 @@
+{
+  "record": {
+    "action": "created",
+    "assistive": false,
+    "uid": "39e6124a-4c89-4d01-98d8-c1fe99c1d882",
+    "timestamp": "2026-12-29T15:37:25Z",
+    "provider": "Local ComfyUI test",
+    "system": "Stable Diffusion",
+    "version": "1.5",
+    "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+  },
+  "unmarked_control": null,
+  "exact_pixel_replay": true,
+  "psnr_db": 44.663135989733085
+}

@@ -74,6 +74,21 @@ def check_exports():
         assert len(ids) == len(evidence["runs"]) == 2
 
 
+def check_server():
+    folder = ROOT / "loopback"
+    assert (folder / "off_00001_.png").read_bytes() == (
+        ROOT / "images" / "704-off.png"
+    ).read_bytes()
+    result = json.loads((folder / "results.json").read_text())
+    with Image.open(folder / "on_00001_.png") as marked:
+        assert not marked.info
+        assert watermark.extract(np.asarray(marked)) == result["record"]
+        assert np.array_equal(
+            watermark.embed(pixels("704-off.png"), result["record"]), np.asarray(marked)
+        )
+    print("Server output matched the graph record and decoder replay")
+
+
 def check_video(name):
     evidence = data(name)
     for trial in evidence["trials"]:
@@ -101,5 +116,6 @@ def check_video(name):
 if __name__ == "__main__":
     check_images()
     check_exports()
+    check_server()
     check_video("video.json")
     check_video("wan-video.json")
