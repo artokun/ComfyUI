@@ -1,0 +1,10 @@
+{
+  "sha256": "f4d549ee7716327ddaa487580599f75364487378de090012214a513cb83217a4",
+  "default": "missing",
+  "recovery": "exact",
+  "control": "null",
+  "method": "reconstruction",
+  "old_errors": 122,
+  "new_errors": 4,
+  "bits": 1600
+}

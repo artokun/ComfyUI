@@ -1,0 +1,32 @@
+{
+  "704": {
+    "identical": true,
+    "values_changed": 0,
+    "vertical_rms": 2.1723859844096618e-17
+  },
+  "1000": {
+    "identical": true,
+    "values_changed": 0,
+    "vertical_rms": 2.212949171530943e-17
+  },
+  "1416": {
+    "identical": true,
+    "values_changed": 0,
+    "vertical_rms": 2.2165827952298347e-17
+  },
+  "krea2": {
+    "identical": true,
+    "values_changed": 0,
+    "vertical_rms": 2.2648470541079282e-17
+  },
+  "minimax-h3": {
+    "identical": true,
+    "values_changed": 0,
+    "vertical_rms": 2.3455170416461372e-17
+  },
+  "nano": {
+    "identical": true,
+    "values_changed": 0,
+    "vertical_rms": 2.2724767575064846e-17
+  }
+}

@@ -1,6 +1,6 @@
 # ComfyUI decoder provenance experiments
 
-See the [current JPEG, video and SynthID study](v3/) for comparisons, scripts and results. The [previous profile](v2/) includes the earlier Krea 2 and H3 study. The material below describes the original per-frame experiment. Use its pinned revision for its reader tests.
+See the [VAE reconstruction study and non-exhaustive failure tables](v4/) for current reader results. The [JPEG, video and SynthID study](v3/) covers the unchanged writer. The [previous profile](v2/) includes the earlier Krea 2 and H3 study. The material below describes the original per-frame experiment. Use its pinned revision for its reader tests.
 
 ## Original study
 
