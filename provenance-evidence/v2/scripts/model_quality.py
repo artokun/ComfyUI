@@ -59,6 +59,8 @@ def draw(data, original, crops):
     buffer = BytesIO()
     page = Canvas(buffer, pagesize=(PAGE / 2, PAGE / 2), invariant=1, pageCompression=1)
     model = f"{data['record']['system']} {data['record']['version']}"
+    if data["model"] == "minimax-h3":
+        model = data["record"]["system"]
     title = f"{model} watermark comparison"
     page.setTitle(title)
     page.setAuthor("ComfyUI VAE provenance proposal")
@@ -221,7 +223,9 @@ def verify_and_render(pdf, original, crops):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("model", nargs="?", default="krea2", choices=("krea2",))
+    parser.add_argument(
+        "model", nargs="?", default="krea2", choices=("krea2", "minimax-h3")
+    )
     slug = parser.parse_args().model
     data, original, crops = load(slug)
     pdf = draw(data, original, crops)

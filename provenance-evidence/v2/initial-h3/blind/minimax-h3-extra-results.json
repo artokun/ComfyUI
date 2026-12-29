@@ -1,0 +1,186 @@
+{
+  "versions": {
+    "python": "3.12.11",
+    "Pillow": "13.0.0",
+    "numpy": "2.6.0"
+  },
+  "source": "minimax-h3",
+  "size_px": 2048,
+  "legend": {
+    "E": "exact full claim",
+    "M": "missing",
+    "W": "wrong",
+    "N": "negative remained null",
+    "F": "non-null negative"
+  },
+  "controls": "Both modes agreed on the original on claim and returned null on off.",
+  "method": "Each edit starts from original RGB pixels. Save fresh PNG. Match full canonical JSON against each unedited control. Float RGB operations use nearest-even rounding and clip to [0,255].",
+  "counts_excluding_originals": {
+    "default": {
+      "E": 7,
+      "M": 3,
+      "W": 0,
+      "N": 10,
+      "F": 0
+    },
+    "recover": {
+      "E": 7,
+      "M": 3,
+      "W": 0,
+      "N": 10,
+      "F": 0
+    }
+  },
+  "rows": [
+    {
+      "edit": "Horizontal flip",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Rotate 0.5 degrees CCW, bicubic, fixed canvas, black fill",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Shift right 3 px and down 5 px, repeat edges",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Resize width to 90%, unchanged height, bicubic",
+      "size_px": [
+        1843,
+        2048
+      ],
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Pillow HSV hue +8 modulo 256",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Vignette RGB gain 1 - 0.15*(x^2+y^2), axes [-1,1]",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "128 colors, median cut, no dithering",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "3x3 median filter",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Add Poisson(4) minus 4 per RGB channel, PCG64 seed 20261230",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Bottom eighth, RGB gain 0.5",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    }
+  ]
+}

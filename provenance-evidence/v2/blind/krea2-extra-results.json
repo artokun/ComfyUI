@@ -17,8 +17,8 @@
   "method": "Each edit starts from original RGB pixels. Save fresh PNG. Match full canonical JSON against each unedited control. Float RGB operations use nearest-even rounding and clip to [0,255].",
   "counts_excluding_originals": {
     "default": {
-      "E": 6,
-      "M": 4,
+      "E": 7,
+      "M": 3,
       "W": 0,
       "N": 10,
       "F": 0
@@ -159,7 +159,7 @@
         1024
       ],
       "default": {
-        "on": "M",
+        "on": "E",
         "off": "N"
       },
       "recover": {

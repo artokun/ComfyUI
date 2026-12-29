@@ -1,5 +1,5 @@
 {
-  "commit": "861d43a44805b71976435b56bf07032a16b11641",
+  "commit": "7305018c32c49391611fb3b62ef815b95b49ec47",
   "latent_sha256": "c33cf346fc324d45feb12a6dbf70dad392c06752e060d17f7428b1e3f69f20d7",
   "disable_metadata": true,
   "resample": "1000 to 250 area, then 1000 via 4x_foolhardy_Remacri.pth",
@@ -9,8 +9,8 @@
         "original": {
           "action": "created",
           "assistive": false,
-          "uid": "3a2d76fb-636d-4d23-b01e-3c8ddf62a5b2",
-          "timestamp": "2026-12-29T16:30:02Z",
+          "uid": "1fe64f3b-27a7-46b4-b6d6-3d4a47462540",
+          "timestamp": "2026-12-29T16:59:53Z",
           "provider": "Local ComfyUI test",
           "system": "Stable Diffusion",
           "version": "1.5",
@@ -20,8 +20,8 @@
         "save": {
           "action": "created",
           "assistive": false,
-          "uid": "3a2d76fb-636d-4d23-b01e-3c8ddf62a5b2",
-          "timestamp": "2026-12-29T16:30:02Z",
+          "uid": "1fe64f3b-27a7-46b4-b6d6-3d4a47462540",
+          "timestamp": "2026-12-29T16:59:53Z",
           "provider": "Local ComfyUI test",
           "system": "Stable Diffusion",
           "version": "1.5",
@@ -30,8 +30,8 @@
         "preview": {
           "action": "created",
           "assistive": false,
-          "uid": "3a2d76fb-636d-4d23-b01e-3c8ddf62a5b2",
-          "timestamp": "2026-12-29T16:30:02Z",
+          "uid": "1fe64f3b-27a7-46b4-b6d6-3d4a47462540",
+          "timestamp": "2026-12-29T16:59:53Z",
           "provider": "Local ComfyUI test",
           "system": "Stable Diffusion",
           "version": "1.5",
@@ -52,8 +52,8 @@
         "original": {
           "action": "created",
           "assistive": false,
-          "uid": "de635b98-95b3-4439-a61a-51499aa74277",
-          "timestamp": "2026-12-29T16:30:05Z",
+          "uid": "53df5f6f-63ee-49ba-8515-8986893afe67",
+          "timestamp": "2026-12-29T16:59:56Z",
           "provider": "Local ComfyUI test",
           "system": "Stable Diffusion",
           "version": "1.5",
@@ -63,8 +63,8 @@
         "save": {
           "action": "created",
           "assistive": false,
-          "uid": "de635b98-95b3-4439-a61a-51499aa74277",
-          "timestamp": "2026-12-29T16:30:05Z",
+          "uid": "53df5f6f-63ee-49ba-8515-8986893afe67",
+          "timestamp": "2026-12-29T16:59:56Z",
           "provider": "Local ComfyUI test",
           "system": "Stable Diffusion",
           "version": "1.5",
@@ -73,8 +73,8 @@
         "preview": {
           "action": "created",
           "assistive": false,
-          "uid": "de635b98-95b3-4439-a61a-51499aa74277",
-          "timestamp": "2026-12-29T16:30:05Z",
+          "uid": "53df5f6f-63ee-49ba-8515-8986893afe67",
+          "timestamp": "2026-12-29T16:59:56Z",
           "provider": "Local ComfyUI test",
           "system": "Stable Diffusion",
           "version": "1.5",

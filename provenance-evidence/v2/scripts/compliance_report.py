@@ -273,7 +273,7 @@ def risks():
             ),
             (
                 "Durability<br/><font color='#9C3D1B'>Unproven</font>",
-                "On two sequences of one scene, the clip reader recovered 6/6 records at each H.264 setting (CRF 23 and 28). Re-encoding Wan from 28 to 23 left 0/3 readable.",
+                "Reducing H3 sky bands cut recovery from 29/34 to 24/34 edits. Only 4/9 new edits passed. Re-encoding Wan from CRF 28 to 23 left 0/3 readable.",
                 "<b>Quality and security teams</b><br/>Test more scenes, edits and codecs. The law calls for permanence or extraordinary difficulty of removal or tampering. Check for false matches.",
             ),
             (

@@ -1,0 +1,171 @@
+{
+  "versions": {
+    "python": "3.12.11",
+    "Pillow": "13.0.0",
+    "numpy": "2.6.0"
+  },
+  "source": "minimax-h3",
+  "size_px": 2048,
+  "legend": {
+    "E": "exact full claim",
+    "M": "missing",
+    "W": "wrong",
+    "N": "negative remained null",
+    "F": "non-null negative"
+  },
+  "controls": "Both modes agreed on the original on claim and returned null on off.",
+  "method": "Each edit starts from original RGB pixels. Save fresh PNG. Match full canonical JSON against each unedited control. Each JPEG step includes a full lossy encode and decode before PNG storage.",
+  "counts_excluding_originals": {
+    "default": {
+      "E": 4,
+      "M": 5,
+      "W": 0,
+      "N": 9,
+      "F": 0
+    },
+    "recover": {
+      "E": 4,
+      "M": 5,
+      "W": 0,
+      "N": 9,
+      "F": 0
+    }
+  },
+  "rows": [
+    {
+      "edit": "Rotate 90 degrees clockwise, lossless transpose",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Square share, Lanczos 1080x1080, JPEG 4:2:0 Q82",
+      "size_px": [
+        1080,
+        1080
+      ],
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Centered portrait feed, Lanczos fit 1080x1350, JPEG 4:2:0 Q85",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "White print border, 48 px on each side",
+      "size_px": [
+        2144,
+        2144
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Widescreen slide, centered 1080x1080 Lanczos on black 1920x1080",
+      "size_px": [
+        1920,
+        1080
+      ],
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Bottom 192 px black band alpha 160/255, white 64 px Sample caption",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Video levels, RGB full range to 16 through 235",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "YCbCr 4:2:0, box chroma reduction then bilinear restoration",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Two shares, Lanczos 1600 then 1024 square, JPEG 4:2:0 Q82 then Q75",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    }
+  ]
+}

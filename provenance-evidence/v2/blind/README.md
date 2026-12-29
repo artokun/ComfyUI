@@ -21,7 +21,7 @@ The 34 edits use the same parameters as the previous blind evaluation. Each star
 
 The lighthouse report `results.json` includes 102 edited on samples and 102 edited off samples per mode. Each three-letter result reads left to right in 704, 1000, 1416 px order. The Krea 2 report `krea2-results.json` covers 34 edited positives and 34 edited negatives per mode. Counts include PNG re-export and exclude untouched controls.
 
-The evaluator received paired PNGs and the public reader, without the implementation. The first results in [first/](first/) predate the additional recovery thresholds. The top-level reports repeat these edits using the tuned reader. The separate [Krea 2 follow-up](krea2-extra-results.json) covers ten more edits chosen after tuning. Each starts with the unedited image and has a matched negative control.
+The evaluator received paired PNGs and the public reader, without the implementation. The first results in [first/](first/) predate the additional recovery thresholds. The top-level reports repeat these edits using the final reader after the H3 grain adjustment. The separate [Krea 2 follow-up](krea2-extra-results.json) covers ten more edits chosen after tuning. Each starts with the unedited image and has a matched negative control.
 
 ## Video
 
@@ -34,3 +34,11 @@ Optional edits in `video-edits.json` compare each derived clip with the same ref
 The reader returns a dictionary or null. Comparison uses the full object serialized as sorted-key JSON, including nested values and array order. E means an exact claim, M a missing claim, W a different claim, N a null negative and F a non-null negative. Invalid control reads, wrong claims and non-null negatives fail the run. Missing claims on edited positives are reported as losses and do not fail the run.
 
 These tests measure readability. They cannot establish authenticity. With one pair per lighthouse size or additional model and one grain field per size, the correlated edits cannot estimate population success rates or isolate the effects of resolution or model choice.
+
+## Frame selection
+
+`python temporal.py` reads all 22 videos. It creates temporary FFV1 clips from the original RGB frames and verifies that every selected RGB byte survives conversion. The controls are the original clip and a full-length FFV1 round trip. The edits drop the first quarter, retain the middle eight frames or retain alternating frames starting at either zero or one. See [the indices and per-file results](temporal-results.json).
+
+## Separate H3 Image run
+
+The default suites need no MiniMax media. H3 Image used the same 34 individual edits and the same ten follow-ups at its own native resolution. The report includes the first H3 run and a repeat after adapting to grain. The evaluator selected [nine new edits](h3-holdout.json) after that change. Reproduction with authorized local inputs is described in the [generation notes](../models/README.md). The published package includes the result tables without the H3 images.

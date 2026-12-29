@@ -16,7 +16,7 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser()
-parser.add_argument("scene", choices=["krea2"])
+parser.add_argument("scene", choices=["krea2", "minimax-h3"])
 parser.add_argument("comfyui", type=Path)
 parser.add_argument("--check", action="store_true")
 args = parser.parse_args()
@@ -61,6 +61,7 @@ import numpy as np
 from PIL import Image
 import comfyui_version
 import nodes
+from comfy_extras.nodes_minimax_h3 import MiniMaxH3ImageConditioning
 import comfy.model_management as mm
 import folder_paths
 # isort: on
@@ -109,8 +110,15 @@ with torch.inference_mode():
         weights_by_kind["text_encoders"], scene["type"], "default"
     )
     progress("loaded text encoder")
-    (cond,) = nodes.CLIPTextEncode().encode(clip, scene["prompt"])
-    (latent,) = nodes.EmptyLatentImage().generate(size, size, 1)
+    if scene["type"] == "minimax":
+        encoded = MiniMaxH3ImageConditioning.execute(
+            clip=clip, prompt=scene["prompt"], width=size, height=size, vae=vae
+        )
+        cond, latent = encoded[0], encoded[1]
+        del encoded
+    else:
+        (cond,) = nodes.CLIPTextEncode().encode(clip, scene["prompt"])
+        (latent,) = nodes.EmptyLatentImage().generate(size, size, 1)
     (negative,) = nodes.ConditioningZeroOut().zero_out(cond)
     del clip
     release()

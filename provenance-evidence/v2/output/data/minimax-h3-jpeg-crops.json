@@ -1,0 +1,124 @@
+{
+  "model": "minimax-h3",
+  "pillow": "13.0.0",
+  "jpeg": "6.2",
+  "method": "Six original 500 by 500 crops, independently encoded once as JPEG 4:2:0 at quality 90. Unscaled. Compare every field with the original claim. All source crops recovered their expected claim or null before compression. Counts are non-null reads, including for the unmarked control. No wrong or unexpected records.",
+  "counts": {
+    "off": {
+      "direct": 0,
+      "recovery": 0
+    },
+    "v1": {
+      "direct": 6,
+      "recovery": 6
+    },
+    "on": {
+      "direct": 2,
+      "recovery": 2
+    }
+  },
+  "rows": [
+    {
+      "x": 0,
+      "y": 0,
+      "side": 500,
+      "off": {
+        "direct": false,
+        "recovery": false
+      },
+      "v1": {
+        "direct": true,
+        "recovery": true
+      },
+      "on": {
+        "direct": false,
+        "recovery": false
+      }
+    },
+    {
+      "x": 1548,
+      "y": 0,
+      "side": 500,
+      "off": {
+        "direct": false,
+        "recovery": false
+      },
+      "v1": {
+        "direct": true,
+        "recovery": true
+      },
+      "on": {
+        "direct": false,
+        "recovery": false
+      }
+    },
+    {
+      "x": 0,
+      "y": 1548,
+      "side": 500,
+      "off": {
+        "direct": false,
+        "recovery": false
+      },
+      "v1": {
+        "direct": true,
+        "recovery": true
+      },
+      "on": {
+        "direct": true,
+        "recovery": true
+      }
+    },
+    {
+      "x": 1548,
+      "y": 1548,
+      "side": 500,
+      "off": {
+        "direct": false,
+        "recovery": false
+      },
+      "v1": {
+        "direct": true,
+        "recovery": true
+      },
+      "on": {
+        "direct": true,
+        "recovery": true
+      }
+    },
+    {
+      "x": 774,
+      "y": 774,
+      "side": 500,
+      "off": {
+        "direct": false,
+        "recovery": false
+      },
+      "v1": {
+        "direct": true,
+        "recovery": true
+      },
+      "on": {
+        "direct": false,
+        "recovery": false
+      }
+    },
+    {
+      "x": 417,
+      "y": 944,
+      "side": 500,
+      "off": {
+        "direct": false,
+        "recovery": false
+      },
+      "v1": {
+        "direct": true,
+        "recovery": true
+      },
+      "on": {
+        "direct": false,
+        "recovery": false
+      }
+    }
+  ]
+}

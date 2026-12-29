@@ -1,5 +1,5 @@
 {
-  "commit": "861d43a44805b71976435b56bf07032a16b11641",
+  "commit": "7305018c32c49391611fb3b62ef815b95b49ec47",
   "latent_sha256": "c33cf346fc324d45feb12a6dbf70dad392c06752e060d17f7428b1e3f69f20d7",
   "disable_metadata": true,
   "resample": "1000 to 250 area, then 1000 via bicubic",
@@ -9,8 +9,8 @@
         "original": {
           "action": "created",
           "assistive": false,
-          "uid": "1932b616-1d0f-4d7b-a02f-ed81bee52f4c",
-          "timestamp": "2026-12-29T16:29:48Z",
+          "uid": "c1f6bc2c-b33c-4880-8c7a-dc8eb4a82a34",
+          "timestamp": "2026-12-29T16:59:40Z",
           "provider": "Local ComfyUI test",
           "system": "Stable Diffusion",
           "version": "1.5",
@@ -20,8 +20,8 @@
         "save": {
           "action": "created",
           "assistive": false,
-          "uid": "1932b616-1d0f-4d7b-a02f-ed81bee52f4c",
-          "timestamp": "2026-12-29T16:29:48Z",
+          "uid": "c1f6bc2c-b33c-4880-8c7a-dc8eb4a82a34",
+          "timestamp": "2026-12-29T16:59:40Z",
           "provider": "Local ComfyUI test",
           "system": "Stable Diffusion",
           "version": "1.5",
@@ -30,8 +30,8 @@
         "preview": {
           "action": "created",
           "assistive": false,
-          "uid": "1932b616-1d0f-4d7b-a02f-ed81bee52f4c",
-          "timestamp": "2026-12-29T16:29:48Z",
+          "uid": "c1f6bc2c-b33c-4880-8c7a-dc8eb4a82a34",
+          "timestamp": "2026-12-29T16:59:40Z",
           "provider": "Local ComfyUI test",
           "system": "Stable Diffusion",
           "version": "1.5",
@@ -52,8 +52,8 @@
         "original": {
           "action": "created",
           "assistive": false,
-          "uid": "87eb16f4-f4b5-430a-ad19-f30cccbdea19",
-          "timestamp": "2026-12-29T16:29:50Z",
+          "uid": "48e5d194-f121-4621-8a2b-ad616c4c49bc",
+          "timestamp": "2026-12-29T16:59:42Z",
           "provider": "Local ComfyUI test",
           "system": "Stable Diffusion",
           "version": "1.5",
@@ -63,8 +63,8 @@
         "save": {
           "action": "created",
           "assistive": false,
-          "uid": "87eb16f4-f4b5-430a-ad19-f30cccbdea19",
-          "timestamp": "2026-12-29T16:29:50Z",
+          "uid": "48e5d194-f121-4621-8a2b-ad616c4c49bc",
+          "timestamp": "2026-12-29T16:59:42Z",
           "provider": "Local ComfyUI test",
           "system": "Stable Diffusion",
           "version": "1.5",
@@ -73,8 +73,8 @@
         "preview": {
           "action": "created",
           "assistive": false,
-          "uid": "87eb16f4-f4b5-430a-ad19-f30cccbdea19",
-          "timestamp": "2026-12-29T16:29:50Z",
+          "uid": "48e5d194-f121-4621-8a2b-ad616c4c49bc",
+          "timestamp": "2026-12-29T16:59:42Z",
           "provider": "Local ComfyUI test",
           "system": "Stable Diffusion",
           "version": "1.5",

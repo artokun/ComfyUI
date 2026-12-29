@@ -1,0 +1,88 @@
+{
+  "model": "minimax-h3",
+  "size": 2048,
+  "record": {
+    "action": "created",
+    "assistive": false,
+    "uid": "6b5fde7c-2701-4a3e-a6ae-31c081cebeee",
+    "timestamp": "2026-12-29T16:55:04Z",
+    "provider": "MiniMax",
+    "system": "MiniMax H3 Image",
+    "version": "H3",
+    "model_id": "minimax_h3_image_pruned_int8_convrot.safetensors"
+  },
+  "crops": [
+    {
+      "side": 500,
+      "x": 0,
+      "y": 0,
+      "exact": true,
+      "control_clear": true
+    },
+    {
+      "side": 500,
+      "x": 1548,
+      "y": 0,
+      "exact": true,
+      "control_clear": true
+    },
+    {
+      "side": 500,
+      "x": 0,
+      "y": 1548,
+      "exact": true,
+      "control_clear": true
+    },
+    {
+      "side": 500,
+      "x": 1548,
+      "y": 1548,
+      "exact": true,
+      "control_clear": true
+    },
+    {
+      "side": 500,
+      "x": 774,
+      "y": 774,
+      "exact": true,
+      "control_clear": true
+    },
+    {
+      "side": 500,
+      "x": 417,
+      "y": 944,
+      "exact": true,
+      "control_clear": true
+    }
+  ],
+  "sky_box": [
+    16,
+    16,
+    208,
+    208
+  ],
+  "v1": {
+    "mse": 2.2677613894144693,
+    "psnr_db": 44.57483004082748,
+    "sky_mse": 2.3958333333333335,
+    "sky_psnr_db": 44.33623757889886,
+    "sky_unchanged_fraction": 0.4279513888888889,
+    "sky_max_channel_delta": 3,
+    "sky_luma_rms": 1.547847968417226,
+    "stripe8_vertical_rms": 1.540172494513451,
+    "stripe8_horizontal_rms": 0.0,
+    "stripe8_vertical_energy_fraction": 0.9901069827571977
+  },
+  "v2": {
+    "mse": 0.9212071100870768,
+    "psnr_db": 48.487230795786836,
+    "sky_mse": 0.002685546875,
+    "sky_psnr_db": 73.84047623677459,
+    "sky_unchanged_fraction": 0.991943359375,
+    "sky_max_channel_delta": 1,
+    "sky_luma_rms": 0.010232502214145865,
+    "stripe8_vertical_rms": 0.0018088679260322258,
+    "stripe8_horizontal_rms": 0.0018088679260322258,
+    "stripe8_vertical_energy_fraction": 0.03125
+  }
+}

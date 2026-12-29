@@ -8,5 +8,15 @@
     "seed": 126959,
     "template": "image_krea2_turbo_t2i_int8.json",
     "prompt": "A square coastal landscape photograph from the silver-blue hour just before sunrise. The upper half of the composition is open cloudless sky with an exceptionally smooth gradient from clear deep blue at the top to muted peach and apricot light above the level ocean horizon. A small white cylindrical lighthouse with a red lantern room stands on a dark basalt headland at the left third. A single sailboat with a cream triangular sail crosses the calm inlet on the right. Fine overlapping ripples catch slivers of warm light. In the lower foreground, sharply detailed barnacles, wet slate boulders, tiny tide pools, coastal grasses and rust orange lichen. Natural colors and clean atmospheric perspective, photographed with a 45 mm lens, precise and quiet. Empty coastline, no people, no lettering, no logos or graphics."
+  },
+  "minimax-h3": {
+    "label": "MiniMax H3 Image",
+    "repo": "Comfy-Org/MiniMax-H3-Image",
+    "type": "minimax",
+    "size": 2048,
+    "steps": 6,
+    "seed": 910311,
+    "template": "image_minimax_h3_image_t2i.json",
+    "prompt": "A square, photorealistic automotive landscape photograph set on an empty high desert plain in late afternoon. The upper half of the frame is a completely clear, unbroken expanse of blue sky, smoothly shifting from azure overhead to pale powder blue at the horizon. Faded mauve mountain ranges recede in the distant heat haze. An unoccupied cherry red vintage two-door coupe with polished chrome bumpers and rounded fenders is parked in side profile in the lower middle of the scene, facing left. The entire car is visible with generous breathing room on both sides, glossy red paint reflecting warm light, subtle sky reflections in the dark windows. Pale ochre sand and gravel below, intricate cracked earth, scattered stones, scrub sagebrush, wisps of dry grass. Long soft shadows stretch to the right. Clear, realistic detail from a medium format camera. The setting is remote, with no people, signs, lettering, logos or graphics."
   }
 }

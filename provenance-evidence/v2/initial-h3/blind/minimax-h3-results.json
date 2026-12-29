@@ -1,0 +1,492 @@
+{
+  "versions": {
+    "python": "3.12.11",
+    "Pillow": "13.0.0",
+    "numpy": "2.6.0",
+    "jpeg": "6.2",
+    "webp": "1.6.0"
+  },
+  "model_order": [
+    "minimax-h3"
+  ],
+  "model_sizes_px": {
+    "minimax-h3": 2048
+  },
+  "legend": {
+    "E": "exact full claim",
+    "M": "missing",
+    "W": "wrong",
+    "N": "negative remained null",
+    "F": "non-null negative"
+  },
+  "controls": "Original on claims present and equal across modes. All original off claims null.",
+  "grain": "Monochrome Gaussian, sigma in 8-bit levels, PCG64 seed 20261229 + input width.",
+  "mixed_export": "Saturation 1.15, contrast 1.1, unsharp (1, 80, 2), JPEG 4:2:0 quality 85.",
+  "counts_excluding_originals": {
+    "default": {
+      "E": 28,
+      "M": 6,
+      "W": 0,
+      "N": 34,
+      "F": 0
+    },
+    "recover": {
+      "E": 29,
+      "M": 5,
+      "W": 0,
+      "N": 34,
+      "F": 0
+    }
+  },
+  "counts_by_model": {
+    "minimax-h3": {
+      "default": {
+        "E": 28,
+        "M": 6,
+        "W": 0,
+        "N": 34,
+        "F": 0
+      },
+      "recover": {
+        "E": 29,
+        "M": 5,
+        "W": 0,
+        "N": 34,
+        "F": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "edit": "PNG re-export",
+      "value": null,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Mono grain sigma",
+      "value": 1,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Mono grain sigma",
+      "value": 3,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Mono grain sigma",
+      "value": 6,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Mono grain sigma",
+      "value": 12,
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Mono grain sigma",
+      "value": 24,
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Saturation factor",
+      "value": 0,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Saturation factor",
+      "value": 0.6,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Saturation factor",
+      "value": 1.3,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Saturation factor",
+      "value": 2,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Warm RGB gains",
+      "value": [
+        1.06,
+        1,
+        0.92
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Cool RGB gains",
+      "value": [
+        0.91,
+        1,
+        1.08
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Duotone",
+      "value": [
+        "#152943",
+        "#ffdfa2"
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Autocontrast cutoff %",
+      "value": 1,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Brightness factor",
+      "value": 1.15,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Contrast factor",
+      "value": 1.25,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Power curve exponent",
+      "value": 0.8,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Unsharp mask (radius, %, threshold)",
+      "value": [
+        1,
+        80,
+        2
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Unsharp mask (radius, %, threshold)",
+      "value": [
+        1.5,
+        150,
+        3
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Unsharp mask (radius, %, threshold)",
+      "value": [
+        2,
+        200,
+        0
+      ],
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Gaussian blur radius",
+      "value": 0.5,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Gaussian blur radius",
+      "value": 1,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Gaussian blur radius",
+      "value": 2,
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Lanczos down then up %",
+      "value": 90,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Lanczos down then up %",
+      "value": 75,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Lanczos down then up %",
+      "value": 50,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Lanczos down then up %",
+      "value": 25,
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Lanczos down only %",
+      "value": 75,
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Center crop retained %, restored",
+      "value": 95,
+      "default": {
+        "on": "M",
+        "off": "N"
+      },
+      "recover": {
+        "on": "M",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "JPEG 4:2:0 quality",
+      "value": 95,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "JPEG 4:2:0 quality",
+      "value": 85,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "JPEG 4:2:0 quality",
+      "value": 75,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "WebP quality",
+      "value": 90,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    },
+    {
+      "edit": "Mixed export",
+      "value": null,
+      "default": {
+        "on": "E",
+        "off": "N"
+      },
+      "recover": {
+        "on": "E",
+        "off": "N"
+      }
+    }
+  ]
+}

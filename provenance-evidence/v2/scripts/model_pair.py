@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "output"
 MODELS = {
     "krea2": ("Krea", "Krea", "2 Turbo"),
+    "minimax-h3": ("MiniMax", "MiniMax H3 Image", "H3"),
 }
 
 

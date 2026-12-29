@@ -112,9 +112,42 @@ def check_krea_timing():
     assert np.array_equal(before, image(OUT / "images/krea2-off.png"))
     mse = np.square(before.astype(np.float64) - after).mean()
     psnr = 10 * np.log10(255**2 / mse)
+    assert (
+        abs(psnr - json.loads((folder / "quality.json").read_text())["psnr_db"]) < 1e-8
+    )
     check_pair(before, after, row["on_claim"], [], psnr)
     print(
         f"Krea 2 timed pair matches control and embedded claim. RGB PSNR {psnr:.4f} dB"
+    )
+
+
+def check_h3_reports():
+    """Check report consistency without the restricted source pixels or weights."""
+    models = ROOT / "models"
+    m = json.loads((models / "minimax-h3-off.json").read_text())
+    timing = json.loads((models / "h3-timing/benchmark.json").read_text())
+    original = data("minimax-h3.json")
+    check_times(timing)
+    quality = json.loads((models / "h3-timing/quality.json").read_text())
+    assert abs(10 * np.log10(255**2 / quality["mse"]) - quality["psnr_db"]) < 1e-8
+    assert original["size"] == timing["size"] == m["scene"]["size"] == 2048
+    assert m["params"] == timing["params"]
+    assert timing["seed"] == m["scene"]["seed"] == 910311
+    assert m["rgb_sha256"] == timing["original_rgb_sha256"] == timing["off_rgb_sha256"]
+    assert timing["identical_to_original"] and timing["off_claim"] is None
+    assert timing["sha256_binary"] == data("benchmark.json")["sha256_binary"]
+    assert original["record"]["uid"] != timing["on_claim"]["uid"]
+    for key in ("provider", "system", "version", "action", "assistive", "model_id"):
+        assert original["record"][key] == timing["on_claim"][key]
+    assert original["record"]["model_id"] == m["checkpoints"][0]["file"].split("/")[-1]
+    for key in ("v1", "v2"):
+        metrics = original[key]
+        assert abs(10 * np.log10(255**2 / metrics["mse"]) - metrics["psnr_db"]) < 1e-8
+    assert len(original["crops"]) == 6 and all(
+        c["control_clear"] for c in original["crops"]
+    )
+    print(
+        "H3 Image report consistency checked. Independent pixel replay requires the source files."
     )
 
 
@@ -175,5 +208,6 @@ if __name__ == "__main__":
         raise SystemExit("Verification requires Python assertions")
     check_images()
     check_krea_timing()
+    check_h3_reports()
     check_exports()
     check_video()

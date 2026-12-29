@@ -30,7 +30,7 @@ LEGEND = {
 }
 
 SIZES = (704, 1000, 1416)
-MODELS = ("krea2",)
+MODELS = ("krea2", "minimax-h3")
 MODES = ("default", "recover")
 EDITS = [
     ("PNG re-export", None),
@@ -367,7 +367,7 @@ def main():
         passed = images(args.workers)
     if args.suite in ("models", "all"):
         passed = (
-            images(args.workers, models=(args.model,) if args.model else MODELS)
+            images(args.workers, models=(args.model,) if args.model else ("krea2",))
             and passed
         )
     if args.suite in ("video", "all"):

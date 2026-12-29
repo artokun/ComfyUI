@@ -24,8 +24,8 @@
   "mixed_export": "Saturation 1.15, contrast 1.1, unsharp (1, 80, 2), JPEG 4:2:0 quality 85.",
   "counts_excluding_originals": {
     "default": {
-      "E": 20,
-      "M": 14,
+      "E": 22,
+      "M": 12,
       "W": 0,
       "N": 34,
       "F": 0
@@ -41,8 +41,8 @@
   "counts_by_model": {
     "krea2": {
       "default": {
-        "E": 20,
-        "M": 14,
+        "E": 22,
+        "M": 12,
         "W": 0,
         "N": 34,
         "F": 0
@@ -73,7 +73,7 @@
       "edit": "Mono grain sigma",
       "value": 1,
       "default": {
-        "on": "M",
+        "on": "E",
         "off": "N"
       },
       "recover": {
@@ -85,7 +85,7 @@
       "edit": "Mono grain sigma",
       "value": 3,
       "default": {
-        "on": "M",
+        "on": "E",
         "off": "N"
       },
       "recover": {
