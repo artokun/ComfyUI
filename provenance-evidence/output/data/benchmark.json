@@ -1,0 +1,489 @@
+{
+  "python": "3.13.12",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "commit": "d4fa1d7c6a0a9b335161e668d74e57381a40f941",
+  "sha256_binary": "45c48850509c48ca288667c75dd98dcb6d3bd4b15e3259f7d2d094391d25659c",
+  "source": {
+    "seed": 431220,
+    "checkpoint": "v1-5-pruned-emaonly-fp16.safetensors",
+    "prompt": "a photograph of a single tall white lighthouse with a red lantern room on a dramatic rocky headland, golden late afternoon light, teal ocean waves crashing against dark cliffs, flowering wild grasses, cumulus clouds, distant mist, coastal landscape photography, detailed textures, 35mm film, natural colors",
+    "negative": "painting, illustration, text, signature, watermark, logo, duplicate tower, blurry, low quality, tilted horizon",
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "cfg": 7,
+    "latents": {
+      "704": {
+        "steps": 30,
+        "denoise": 1.0,
+        "sha256": "2f7f9af6d8c44846af97830f2f37eef08cd3d3bbffa8822d138f0e1d2f065777"
+      },
+      "1000": {
+        "steps": 18,
+        "denoise": 0.29,
+        "sha256": "c33cf346fc324d45feb12a6dbf70dad392c06752e060d17f7428b1e3f69f20d7"
+      },
+      "1416": {
+        "steps": 16,
+        "denoise": 0.24,
+        "sha256": "076106df2a16fab2c30823bbec6512bd5bc56f4d514c5c6e79b0ac5d5247091a"
+      }
+    }
+  },
+  "trials": 20,
+  "results": [
+    {
+      "size": 704,
+      "off_ms": [
+        70.7146,
+        70.212,
+        70.4616,
+        70.5453,
+        71.0095,
+        70.5748,
+        70.5422,
+        70.4422,
+        70.482,
+        70.1125,
+        70.4611,
+        70.514,
+        70.119,
+        70.6972,
+        70.8233,
+        70.4149,
+        70.5253,
+        70.2571,
+        70.0949,
+        70.8977
+      ],
+      "on_ms": [
+        86.3867,
+        87.7656,
+        87.6466,
+        88.1488,
+        86.7736,
+        85.1631,
+        85.5011,
+        86.3923,
+        86.8116,
+        86.1257,
+        86.9329,
+        86.341,
+        85.9025,
+        86.0911,
+        86.3349,
+        86.9646,
+        86.5759,
+        86.329,
+        86.3127,
+        84.883
+      ],
+      "off_median": 70.49799999999999,
+      "on_median": 86.36385,
+      "paired_delta_median": 15.981650000000002,
+      "mse": 2.239514059271694,
+      "psnr_db": 44.62926567654986,
+      "max_delta": 4,
+      "changed_pixels": 340603,
+      "off_claim": null,
+      "on_claim": {
+        "action": "created",
+        "assistive": false,
+        "uid": "3fba4fc2-7757-42cc-9dac-c37997d288db",
+        "timestamp": "2026-12-29T15:21:37Z",
+        "provider": "Local ComfyUI test",
+        "system": "Stable Diffusion",
+        "version": "1.5",
+        "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+      },
+      "crops": [
+        {
+          "x": 0,
+          "y": 0,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 204,
+          "y": 0,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 102,
+          "y": 102,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 0,
+          "y": 204,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 204,
+          "y": 204,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 55,
+          "y": 124,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        }
+      ]
+    },
+    {
+      "size": 1000,
+      "off_ms": [
+        149.6592,
+        148.9307,
+        148.0332,
+        147.511,
+        146.9446,
+        147.3005,
+        147.064,
+        146.6624,
+        146.583,
+        147.4253,
+        147.2644,
+        150.0875,
+        150.8834,
+        148.6289,
+        151.0693,
+        148.5184,
+        148.7207,
+        151.6318,
+        152.8146,
+        150.7037
+      ],
+      "on_ms": [
+        183.3612,
+        181.4647,
+        180.3663,
+        178.0583,
+        176.7785,
+        176.3109,
+        179.6675,
+        178.2224,
+        178.3891,
+        178.3807,
+        178.1966,
+        177.6955,
+        186.0262,
+        179.4206,
+        185.1557,
+        181.3733,
+        184.4315,
+        176.9459,
+        183.2822,
+        182.8097
+      ],
+      "off_median": 148.57365,
+      "on_median": 179.54405,
+      "paired_delta_median": 31.68305000000001,
+      "mse": 2.2184326666666667,
+      "psnr_db": 44.670341092166844,
+      "max_delta": 3,
+      "changed_pixels": 647648,
+      "off_claim": null,
+      "on_claim": {
+        "action": "created",
+        "assistive": false,
+        "uid": "65683765-6b50-4942-b5db-32185fec6a61",
+        "timestamp": "2026-12-29T15:21:46Z",
+        "provider": "Local ComfyUI test",
+        "system": "Stable Diffusion",
+        "version": "1.5",
+        "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+      },
+      "crops": [
+        {
+          "x": 0,
+          "y": 0,
+          "side": 704,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 296,
+          "y": 0,
+          "side": 704,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 148,
+          "y": 148,
+          "side": 704,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 0,
+          "y": 296,
+          "side": 704,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 296,
+          "y": 296,
+          "side": 704,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 79,
+          "y": 180,
+          "side": 704,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 500,
+          "y": 0,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 250,
+          "y": 250,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 0,
+          "y": 500,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 500,
+          "y": 500,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 135,
+          "y": 305,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        }
+      ]
+    },
+    {
+      "size": 1416,
+      "off_ms": [
+        359.4547,
+        362.4151,
+        359.0286,
+        366.5554,
+        363.6101,
+        365.8591,
+        364.8915,
+        364.2549,
+        360.9653,
+        365.4913,
+        365.5158,
+        363.1448,
+        366.5829,
+        363.3018,
+        366.3332,
+        360.851,
+        378.2044,
+        369.2174,
+        370.5343,
+        376.3681
+      ],
+      "on_ms": [
+        421.0046,
+        422.6941,
+        427.2405,
+        425.7283,
+        424.6464,
+        424.3348,
+        418.4,
+        428.2708,
+        426.2452,
+        433.2835,
+        425.744,
+        422.8493,
+        421.4876,
+        427.0654,
+        431.6057,
+        423.774,
+        419.0659,
+        431.4626,
+        432.5533,
+        436.8077
+      ],
+      "off_median": 365.19140000000004,
+      "on_median": 425.73615,
+      "paired_delta_median": 61.29310000000001,
+      "mse": 2.2885412344260376,
+      "psnr_db": 44.53521619012889,
+      "max_delta": 3,
+      "changed_pixels": 1180448,
+      "off_claim": null,
+      "on_claim": {
+        "action": "created",
+        "assistive": false,
+        "uid": "eeed05f6-a750-456c-ba93-7632dd5334f5",
+        "timestamp": "2026-12-29T15:22:07Z",
+        "provider": "Local ComfyUI test",
+        "system": "Stable Diffusion",
+        "version": "1.5",
+        "model_id": "v1-5-pruned-emaonly-fp16.safetensors"
+      },
+      "crops": [
+        {
+          "x": 0,
+          "y": 0,
+          "side": 1000,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 416,
+          "y": 0,
+          "side": 1000,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 208,
+          "y": 208,
+          "side": 1000,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 0,
+          "y": 416,
+          "side": 1000,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 416,
+          "y": 416,
+          "side": 1000,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 112,
+          "y": 253,
+          "side": 1000,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "side": 704,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 712,
+          "y": 0,
+          "side": 704,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 356,
+          "y": 356,
+          "side": 704,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 0,
+          "y": 712,
+          "side": 704,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 712,
+          "y": 712,
+          "side": 704,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 192,
+          "y": 434,
+          "side": 704,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 916,
+          "y": 0,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 458,
+          "y": 458,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 0,
+          "y": 916,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 916,
+          "y": 916,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        },
+        {
+          "x": 247,
+          "y": 558,
+          "side": 500,
+          "exact": true,
+          "control_clear": true
+        }
+      ]
+    }
+  ]
+}
